@@ -4,4 +4,4 @@
 
 ### Installation
 
-* [IntelliJ IDEA plugin](install-server)
+* [IntelliJ IDEA plugin](IntelliJ IDEA plugin)
