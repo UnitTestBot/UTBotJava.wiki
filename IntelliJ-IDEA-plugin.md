@@ -1,3 +1,11 @@
+<!---
+name: IntelliJ IDEA plugin
+route: /docs/java/installation/intellij-idea-plugin
+parent: Documentation
+menu: Installation
+description: IntelliJ IDEA plugin installation guide
+--->
+
 This page provides a step-by-step guide to install the UnitTestBot plugin for IntelliJ IDEA.
 
 # Prerequisites
