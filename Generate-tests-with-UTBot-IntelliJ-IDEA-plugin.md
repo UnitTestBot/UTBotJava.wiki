@@ -1,5 +1,5 @@
 <!---
-name: IntelliJ IDEA plugin
+name: Generate tests with UTBot IntelliJ IDEA plugin
 route: /docs/java/usage/generate-tests-with-plugin
 parent: Documentation
 menu: Usage
