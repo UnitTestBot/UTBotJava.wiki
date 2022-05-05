@@ -1,4 +1,4 @@
-# How-to generate tests for Java code with UnitTestBot plugin
+To generate tests for Java code you must do the following steps:
 
 1. Open your Java Project in IntelliJ IDEA and find a class you want to cover by unit tests:
 
