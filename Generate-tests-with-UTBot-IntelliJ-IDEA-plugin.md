@@ -3,7 +3,7 @@ name: Generate tests with UTBot IntelliJ IDEA plugin
 route: /docs/java/usage/generate-tests-with-plugin
 parent: Documentation
 menu: Usage
-description: How-to generate tests with UTBot IntelliJ IDEA plugin
+description: How-to generate tests with UTBot IntelliJ IDEA plugin guide
 --->
 
 To generate tests for Java code with UTBot plugin you must do the following steps:
