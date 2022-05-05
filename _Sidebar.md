@@ -8,4 +8,4 @@
 
 ### Usage
 
-* [Generating tests with UTBot IntelliJ IDEA plugin](generate-tests-with-plugin)
+* [Generate tests with UTBot IntelliJ IDEA plugin](generate-tests-with-plugin)
