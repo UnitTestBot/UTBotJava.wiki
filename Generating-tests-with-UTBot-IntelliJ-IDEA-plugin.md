@@ -1,3 +1,11 @@
+<!---
+name: IntelliJ IDEA plugin
+route: /docs/java/usage/generate-tests-with-plugin
+parent: Documentation
+menu: Usage
+description: How-to generate tests with UTBot IntelliJ IDEA plugin tests
+--->
+
 To generate tests for Java code you must do the following steps:
 
 1. Open your Java Project in IntelliJ IDEA and find a class you want to cover by unit tests:
