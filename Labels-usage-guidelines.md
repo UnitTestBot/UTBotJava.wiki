@@ -1,3 +1,3 @@
-## We recommend to use labels in this cases
+## We recommend to use labels only in this cases
 
 * bug
