@@ -15,18 +15,34 @@ Something isn't working
 
 ![image](https://user-images.githubusercontent.com/105667799/170533338-082f808e-b74b-437d-802e-568099036b1e.png)
 
-(Description, examples)
-
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170533255-7fe1342b-4121-44f8-8678-78e52581235e.png)
-
-(Description, examples)
 
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170533304-e0f95623-1fa5-427b-8545-ceb4113de597.png)
 
-(Description, examples)
+#
+
+![image](https://user-images.githubusercontent.com/105667799/170537552-fba154f5-14b8-4054-aa3b-d0c7a040677f.png)
 
 #
+
+![image](https://user-images.githubusercontent.com/105667799/170537570-ae56bc9f-19b7-4864-8a92-05e5b7f5f342.png)
+
+#
+
+![image](https://user-images.githubusercontent.com/105667799/170537578-37181739-204f-4527-a337-17333d45542d.png)
+
+#
+
+![image](https://user-images.githubusercontent.com/105667799/170537586-ef98f24c-d12d-47b3-95eb-e396c2a14337.png)
+
+#
+
+![image](https://user-images.githubusercontent.com/105667799/170537612-daeed618-7cc2-44e6-9d67-d74939761dae.png)
+
+#
+
+![image](https://user-images.githubusercontent.com/105667799/170537619-538ec3a4-1f50-4f19-8bf3-71ce7e2d1afe.png)
