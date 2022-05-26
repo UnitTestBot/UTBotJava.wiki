@@ -1,7 +1,7 @@
 ## We recommend to use labels only in this cases
 
 
-![image](https://user-images.githubusercontent.com/105667799/170533121-ae3fafaa-7dee-4b18-808d-137dbd572b96.png)
+# ![image](https://user-images.githubusercontent.com/105667799/170533121-ae3fafaa-7dee-4b18-808d-137dbd572b96.png)
 
 Something isn't working
 
