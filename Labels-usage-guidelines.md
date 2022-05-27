@@ -13,7 +13,15 @@ Something isn't working
 
 #
 
-![image](https://user-images.githubusercontent.com/105667799/170533338-082f808e-b74b-437d-802e-568099036b1e.png)
+![engine](https://user-images.githubusercontent.com/105667799/170533338-082f808e-b74b-437d-802e-568099036b1e.png)
+
+This label applies to the issues and pull requests related to `org.utbot.engine` package.
+Use it if your issue or fix deals with model construction (including Soot and Jimple),
+memory modeling, symbolic values, wrappers, mocking, value resolving, or interaction
+with the SMT solver.
+
+Path selector issues generally should also have the "engine" label, except the problem
+is specific to a ML-based path selection algorithm.
 
 #
 
