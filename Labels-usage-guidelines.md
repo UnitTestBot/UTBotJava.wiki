@@ -20,7 +20,7 @@ Use it if your issue or fix deals with model construction (including Soot and Ji
 memory modeling, symbolic values, wrappers, mocking, value resolving, or interaction
 with the SMT solver.
 
-Path selector issues generally should also have the "engine" label, except the problem
+Path selector issues generally should also have the "engine" label, unless the problem
 is specific to a ML-based path selection algorithm.
 
 #
