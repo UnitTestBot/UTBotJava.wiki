@@ -1,6 +1,6 @@
 <!---
 name: Generate tests with IntelliJ IDEA plugin
-route: generate-tests-with-plugin
+route: usage/generate-tests-with-plugin
 parent: Documentation
 menu: Usage
 description: How-to generate tests with UTBot IntelliJ IDEA plugin guide
