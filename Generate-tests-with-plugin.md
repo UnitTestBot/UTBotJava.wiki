@@ -1,5 +1,5 @@
 <!---
-name: Generate tests with IntelliJ IDEA plugin
+name: Generate tests with plugin
 route: /docs/java/usage/generate-tests-with-plugin
 parent: Documentation
 menu: Usage
