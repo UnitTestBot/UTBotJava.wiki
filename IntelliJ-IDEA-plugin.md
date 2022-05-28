@@ -26,8 +26,8 @@ We assume you have IntelliJ IDEA 2020.2 / 2020.3 already installed on your machi
 
 4. Select the plugin on File Tree Dialog:
 
-![Choose plugin](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/utbot-java/Choose_Plugin.png)
+![Choose plugin](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/utbot-java/Choose_Plugin.PNG)
 
 5. Click on **OK**. Installation takes a few seconds. That's it - the plugin is ready for work!
 
-![Plugin installed](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/utbot-java/PluginInstalled.png)
+![Plugin installed](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/utbot-java/PluginInstalled.PNG)
