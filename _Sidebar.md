@@ -9,5 +9,3 @@
 ### Usage
 
 * [Generate tests with IntelliJ IDEA plugin](generate-tests-with-plugin)
-
-*
