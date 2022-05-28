@@ -8,4 +8,4 @@
 
 ### Usage
 
-* [Generate tests with IntelliJ IDEA plugin](generate-tests-with-plugin)
+* [Generate tests with plugin](generate-tests-with-plugin)
