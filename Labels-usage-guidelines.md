@@ -10,7 +10,10 @@ Indicates an unexpected problem or unintended behavior.
 
 ![codegen](https://user-images.githubusercontent.com/105667799/170533202-aff46257-4745-4cc7-a6de-33f56e99a052.png)
 
-(Description, examples)
+This label applies to the issues and pull requests related to `org.utbot.framework.codegen`package.
+Use it if your issue or fix deals with generating code based on obtained from symbolic engine executions.
+It may relate to generation on both supported languages (Java and Kotlin). Code generator related class
+named are often marked with `Cg` prefix or with `CodeGenerator` suffix.
 
 #
 
