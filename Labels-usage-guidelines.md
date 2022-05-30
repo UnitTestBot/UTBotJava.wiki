@@ -38,19 +38,31 @@ is specific to a ML-based path selection algorithm.
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170537570-ae56bc9f-19b7-4864-8a92-05e5b7f5f342.png)
+Good for newcomers.
+Indicates a good issue for first-time contributors.
 
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170537578-37181739-204f-4527-a337-17333d45542d.png)
+Extra attention is needed.
+Indicates that a maintainer wants help on an issue or pull request.
 
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170537586-ef98f24c-d12d-47b3-95eb-e396c2a14337.png)
+This doesn't seem right.
+Indicates that an issue, pull request, or discussion is no longer relevant.
 
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170537612-daeed618-7cc2-44e6-9d67-d74939761dae.png)
 
+Further information is requested. 
+Indicates that an issue, pull request, or discussion needs more information.
+
 #
 
 ![image](https://user-images.githubusercontent.com/105667799/170537619-538ec3a4-1f50-4f19-8bf3-71ce7e2d1afe.png)
+
+This will not be worked on. 
+Indicates that work won't continue on an issue, pull request, or discussion.
