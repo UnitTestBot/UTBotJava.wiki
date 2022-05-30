@@ -8,15 +8,6 @@ Indicates an unexpected problem or unintended behavior.
 
 #
 
-![codegen](https://user-images.githubusercontent.com/105667799/170533202-aff46257-4745-4cc7-a6de-33f56e99a052.png)
-
-This label applies to the issues and pull requests related to `org.utbot.framework.codegen`package.
-Use it if your issue or fix deals with generating (rendering) code of unit tests based on obtained
-from symbolic engine executions. It may relate to generation on both supported languages (Java and Kotlin). 
-Code generator related class names are often marked with `Cg` prefix or with `CodeGenerator` suffix.
-
-#
-
 ![engine](https://user-images.githubusercontent.com/105667799/170533338-082f808e-b74b-437d-802e-568099036b1e.png)
 
 This label applies to the issues and pull requests related to `org.utbot.engine` package.
@@ -26,6 +17,25 @@ with the SMT solver.
 
 Path selector issues generally should also have the "engine" label, unless the problem
 is specific to a ML-based path selection algorithm.
+
+#
+
+![ui](https://user-images.githubusercontent.com/29856383/171006007-3ad32d41-1968-4a43-ac4b-f68f016f978b.png)
+
+
+This label applies to the issues and pull requests related to `org.utbot.intellij` module.
+Use it if your changes in code are related to plugin UI appearance (mostly `ui` package)
+or close functionality: frameworks installation, sarif reports generation, etc.
+
+#
+
+![codegen](https://user-images.githubusercontent.com/29856383/171006369-d7810250-258d-4b8d-8321-2742bd0a81db.png)
+
+
+This label applies to the issues and pull requests related to `org.utbot.framework.codegen`package.
+Use it if your issue or fix deals with generating (rendering) code of unit tests based on obtained
+from symbolic engine executions. It may relate to generation on both supported languages (Java and Kotlin). 
+Code generator related class names are often marked with `Cg` prefix or with `CodeGenerator` suffix.
 
 #
 
