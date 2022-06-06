@@ -28,6 +28,7 @@ We assume you have IntelliJ IDEA 2020.2 / 2020.3 already installed on your machi
 
 <img src="https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/images/utbot-java/Choose-plugin.PNG" width="450" >
 
-5. Click on **OK**. Installation takes a few seconds. That's it - the plugin is ready for work!
+5. Click **OK**. Installation takes a few seconds. Relaunch IDEA to see the UnitTestBot plugin in the list of installed plugins.
+That's it - the plugin is ready for work!
 
 ![Plugin installed](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/utbot-java/PluginInstalled.PNG)
