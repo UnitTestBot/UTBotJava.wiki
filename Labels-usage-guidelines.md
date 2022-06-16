@@ -1,7 +1,7 @@
 ## We recommend to use labels only in this cases
 
 
-![bug](https://user-images.githubusercontent.com/105667799/170533121-ae3fafaa-7dee-4b18-808d-137dbd572b96.png)
+![bug](https://user-images.githubusercontent.com/105667799/174024086-70fe025f-2e0b-47da-9d96-fbbffd62e525.png)
 
 Something isn't working.
 Indicates an unexpected problem or unintended behavior.
