@@ -73,7 +73,7 @@ Indicates that a maintainer wants help on an issue or pull request.
 
 ![170537586-ef98f24c-d12d-47b3-95eb-e396c2a14337-depositphotos-bgremover](https://user-images.githubusercontent.com/106974353/174106017-4be04dff-0451-46f1-b552-e5f5f3730438.png)
 
-This doesn't seem right.
+This issue / PR doesn't seem right.
 Indicates that an issue, pull request, or discussion is no longer relevant.
 
 #
