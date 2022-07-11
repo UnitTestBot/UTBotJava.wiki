@@ -18,7 +18,7 @@ To generate tests for Java code with UTBot plugin you must do the following step
 ![IDEA project](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/images/utbot-java/IDEA_Project.jpg)
 </details>
 
-2. **Click to Alt + U** - or - **right mouse click** on the file → **Generate tests with UtBot**..:
+2. **Click to Alt + Shift + U** - or - **right mouse click** on the file → **Generate tests with UtBot**..:
 
 <details>
   <summary>
