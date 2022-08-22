@@ -16,7 +16,7 @@ The main CI features in UTBot Java:
 
 ## Reproducible environment
 
-Crucial CI workflows run in docker containers thus you can reproduce the environment locally (see the detailed information). The environment can be used for running tests or for debugging (see the detailed information).
+Crucial CI workflows run in docker containers thus you can reproduce the environment locally [(see detailed information)](https://github.com/UnitTestBot/UTBotJava/wiki/docker-for-utbot-java). The environment can be used for running tests or for debugging (see the detailed information).
 
 ## Monitoring processes
 
