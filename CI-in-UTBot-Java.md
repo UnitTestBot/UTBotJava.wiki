@@ -1,3 +1,11 @@
+<!---
+name: CI in UTBot Java
+route: /docs/java/ci/ci-in-utbot-java
+parent: Documentation
+menu: CI
+description: CI processes description
+--->
+
 # CI features
 
 UTBot Java offers contributors bunch of workflows e.g., the workflow _building the project and running tests_, the workflow _archiving plugin and CLI_.
