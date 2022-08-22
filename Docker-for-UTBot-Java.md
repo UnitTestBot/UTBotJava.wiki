@@ -1,3 +1,11 @@
+<!---
+name: Docker for UTBot Java
+route: /docs/java/ci/docker-for-utbot-java
+parent: Documentation
+menu: CI
+description: Setting up docker for UTBot Java building/debugging
+--->
+
 # Reproducible environment
 
 It's available to download docker image with the environment for UTBot. The environment is also used in the crucial CI scripts focused on building project and running tests.
