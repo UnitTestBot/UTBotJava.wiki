@@ -81,8 +81,7 @@ gradle clean build --no-daemon
 
 Set up **breakpoints** wherever you want → **Run** new **Configuration** in **Debug** mode
 
-7.
-. Exit container
+7. Exit container
 ```
 exit
 ```
