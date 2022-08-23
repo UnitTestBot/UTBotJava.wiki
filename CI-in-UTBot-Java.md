@@ -24,10 +24,13 @@ If you have any questions of where images are placed, how many they are, what so
 
 ## All stages Monitoring
 
-Since the workflow has started you can get the access to the monitoring server. The server offers developers such metrics statistics:
-* container metrics - graphics with the RAM, CPU, ... consuming in the container
-* host metrics - graphics with the RAM, CPU, ... consuming on the host
-* Java metrics - graphics with ...
+Since the workflow has started you can get the access to the monitoring server. The server offers developers the following dashboards:
+
+* **Node Exporter Full** - metrics of consuming the RAM, CPU, Network and other resources on the host
+* **JVM dashboard** (don't forget to set job to `pushgateway`) - Java metrics
+* **Test executor statistics*** - RAM consuming by Java processes
+* **cAdvisor: container details*** - system resources consuming by certain container
+* **cAdvisor: host summary*** - summarized system resources consuming by all containers
 
 # Available workflows
 
