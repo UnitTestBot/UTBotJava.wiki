@@ -18,7 +18,7 @@ The main CI features in UTBot Java:
 
 Crucial CI workflows run in docker containers thus you can reproduce the environment locally. The environment can be used for running tests or for debugging ([see detailed information](https://github.com/UnitTestBot/UTBotJava/wiki/docker-for-utbot-java)).
 
-## Monitoring processes
+## All stages Monitoring
 
 Since the workflow has started you can get the access to the monitoring server. The server offers developers such metrics statistics:
 * container metrics - graphics with the RAM, CPU, ... consuming in the container
