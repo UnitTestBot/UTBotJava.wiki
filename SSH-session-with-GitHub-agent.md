@@ -8,7 +8,7 @@ description: How to setup SSH session with GitHub agent
 
 # SSH session with GitHub agent
 
-It's available to use **action** in your **workflows** that lets set up SSH session with GitHub agent. The detailed information can be found in the [official repository](https://github.com/mxschmitt/action-tmate).
+It's available to use **action** letting set up SSH session with GitHub agent in your **workflows**. The detailed documentation with the examples of use can be found in the [official repository](https://github.com/mxschmitt/action-tmate).
 
 The action setting SSH session can be plugged easily with the example below:
 ```
