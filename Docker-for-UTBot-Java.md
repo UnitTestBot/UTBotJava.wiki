@@ -36,7 +36,7 @@ docker pull unittestbot/java-env:java11-zulu-jdk-fx-gradle7.4.2-kotlinc1.7.0
 # -v {utbot-repository-root}:/usr/utbot-debug - mounts the host directory into the container directory
 # -it - make the container look like a terminal connection session
 # -w /usr/utbot-tests - sets up working directory inside the container
-docker run -it -v {utbot-repository-root}:/usr/utbot-tests --name utbot-tests -w /usr/utbot-tests unittestbot/java-env:java11-zulu-jdk-fx-gradle7.4.2-kotlinc1.7.0
+docker run -it -v <utbot-repository-root>:/usr/utbot-tests --name utbot-tests -w /usr/utbot-tests unittestbot/java-env:java11-zulu-jdk-fx-gradle7.4.2-kotlinc1.7.0
 ```
 3. Do whatever you want
 
@@ -71,7 +71,7 @@ docker pull unittestbot/java-env:java11-zulu-jdk-fx-gradle7.4.2-kotlinc1.7.0
 ```
 3. Run docker container 
 ```bash
-# -v {utbot-repository-root}:/usr/utbot-debug - mounts the host directory into the container directory
+# -v <utbot-repository-root>:/usr/utbot-debug - mounts the host directory into the container directory
 # -it - make the container look like a terminal connection session
 # -w /usr/utbot-tests - sets up working directory inside the container
 # -p 5005:5005 - mounts the host port into the container port (debugging port)
