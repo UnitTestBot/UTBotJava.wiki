@@ -1,0 +1,19 @@
+<!---
+name: SSH session with GitHub agent
+route: /docs/java/ci/ssh-session-with-github-agent
+parent: Documentation
+menu: CI
+description: How to setup SSH session with GitHub agent
+--->
+
+# SSH session with GitHub agent
+
+It's available to use **action** in your **workflows** that lets set up SSH session with GitHub agent. The detailed information can be found in the [official repository](https://github.com/mxschmitt/action-tmate).
+
+The action setting SSH session can be plugged easily with the example below:
+```
+- name: Setup tmate session
+  uses: mxschmitt/action-tmate@v3
+```
+
+There are also some ways to setup action behavior. E.g., the default behavior of the action is to remain SSH session open until the workflow times out. It's available to setup timeout parameter yourself.
