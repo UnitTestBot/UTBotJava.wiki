@@ -85,7 +85,7 @@ export GRADLE_OPTS=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address
 ```
 gradle clean build --no-daemon
 ```
-6. Attach in IntelliJ IDEA to the gradle proccess in the container
+6. Attach in IntelliJ IDEA to the gradle process in the container
 
 Set up **breakpoints** wherever you want → **Run** new **Configuration** in **Debug** mode
 
