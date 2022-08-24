@@ -16,4 +16,6 @@ The action setting SSH session can be easily plugged in your workflow with the e
   uses: mxschmitt/action-tmate@v3
 ```
 
+When the action is plugged in the workflow log can be found the URL. By the URL you can access the terminal of your host.
+
 There are also some ways to setup action behavior. E.g., the default behavior of the action is to remain SSH session open until the workflow times out. It's available to setup timeout parameter yourself.
