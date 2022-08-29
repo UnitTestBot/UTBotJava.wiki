@@ -11,7 +11,7 @@ description: Setting up docker for UTBot Java building/debugging
 It's available to download docker image with the environment for UTBot. The environment is also used in the crucial CI scripts focused on building project and running tests.
 
 The docker image pre-installed environment includes:
-1. *Java 11* + *JDK* and *FX* packages 
+1. *Java 11* + *JDK* package 
 3. *Gradle 7.4.2*
 3. *Kotlin compiler 1.7.10*
 
@@ -29,7 +29,7 @@ Do the following steps to run tests in docker container:
 
 1. Pull docker image
 ```
-docker pull unittestbot/java-env:java11-zulu-jdk-fx-gradle7.4.2-kotlinc1.7.0
+docker pull unittestbot/java-env:java11-zulu-jdk-gradle7.4.2-kotlinc1.7.0
 ```
 2. Run docker container
 ```bash
