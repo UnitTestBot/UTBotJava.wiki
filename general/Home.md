@@ -6,10 +6,10 @@ It is based on a custom Symbolic Virtual Machine to analyze bytecode, traverse i
 
 ### Requirements
 JDK Version
-OpenJDK 1.8+ compatible
+OpenJDK 1.8 - 11 compatible
 
 ### IDE
-IntelliJ IDEA 2020.2+
+IntelliJ IDEA 2022.1 - 2022.1.4
 
 ### Build system
-Maven/Gradle
+Maven/Gradle/IntelliJ
