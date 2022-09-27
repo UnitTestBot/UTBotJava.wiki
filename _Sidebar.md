@@ -11,7 +11,7 @@
 * [Generate tests with plugin](generate-tests-with-plugin)
 * [Labels usage guidelines](Labels-usage-guidelines)
    * [Static code analysis with UTBotJava-action](Static-code-analysis-with-UTBotJava-action)
-* [RD for UTBotJava](RD-for-UTBotJava)
+      * [RD for UTBotJava](RD-for-UTBotJava)
 
 ### CI
 
