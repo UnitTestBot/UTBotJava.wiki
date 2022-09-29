@@ -22,8 +22,6 @@
 
 ## Сonfigure test generation according to your testing purposes
 
-***
-
 ### Mocking settings
 
 * Are your units [solitary or sociable](https://martinfowler.com/bliki/UnitTest.html)? Do you need mocking? What kind of 
