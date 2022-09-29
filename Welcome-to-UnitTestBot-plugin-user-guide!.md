@@ -17,8 +17,8 @@ What's in the guide:
 * [Generate tests with default configuration](https://github.com/UnitTestBot/UTBotJava/wiki/Generate-tests-with-default-configuration)
 
 * [Fine-tune test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#test-sources-root)
-  
- * [Сonfigure test generation according to your testing purposes](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#%D1%81onfigure-test-generation-according-to-your-testing-purposes)
+
+   * [Сonfigure test generation according to your testing purposes](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#%D1%81onfigure-test-generation-according-to-your-testing-purposes)
       * [Mocking settings](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mocking-settings)
       * [Parameterized tests](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#parameterized-tests)
       * [Testing framework](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#testing-framework)
@@ -26,15 +26,15 @@ What's in the guide:
       * [Test sources root](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#test-sources-root)
       * [Generate tests for](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#generate-tests-for)
   
- * [Experiment with test generation to reach higher coverage](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#experiment-with-test-generation-to-reach-higher-coverage)
+   * [Experiment with test generation to reach higher coverage](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#experiment-with-test-generation-to-reach-higher-coverage)
       * [Hanging test timeout (milliseconds per method)](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#hanging-test-timeout-milliseconds-per-method)
       * [Test generation timeout (seconds per class)](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#test-generation-timeout-seconds-per-class)
       * [Test generation method](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#test-generation-method)
    
-* [Configure test behavior and appearance](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#configure-test-behavior-and-appearance)
-   * [Tests with exceptions](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#tests-with-exceptions)
-   * [Overflow detection](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#overflow-detection)
-   * [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style)
+   * [Configure test behavior and appearance](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#configure-test-behavior-and-appearance)
+      * [Tests with exceptions](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#tests-with-exceptions)
+      * [Overflow detection](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#overflow-detection)
+      * [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style)
 
 * [Get use of test results](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results)
    * [Explore test suites](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#explore-test-suites)
