@@ -10,17 +10,6 @@
    * [What is SARIF?](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#what-is-sarif)
    * [How to get SARIF report in UnitTestBot](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#how-to-get-sarif-report-in-unittestbot)
 
-***
-
-
-To get the most out of UnitTestBot:
-
-* explore test suites
-* read test descriptions
-* run generated tests
-* view coverage
-* get SARIF reports
-
 ## Explore test suites
 
 ### View clustered tests
