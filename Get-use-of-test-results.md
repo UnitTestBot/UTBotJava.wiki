@@ -31,7 +31,7 @@ each divided into:
 
 Find the example below:
 
-![Screenshot of UnitTestBot output structure, showing test suites](C:\Users\oWX1188628\Desktop\Structure.PNG)
+![Screenshot of UnitTestBot output structure, showing test suites](https://user-images.githubusercontent.com/64418523/193044976-c83d990d-3211-4218-8c07-57d628ccf780.PNG)
 
 Dive into these suites to find test methods with detailed descriptions.
 
