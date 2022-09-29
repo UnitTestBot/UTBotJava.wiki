@@ -1,5 +1,5 @@
 ### User guide
-* [Welcome](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome)
+* [Welcome to UnitTestBot plugin user guide!](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome)
 * [Install or update plugin](Install-or-update-plugin.md)
 * [Check system requirements](Check-system-requirements.md)
 * [Generate tests with default configuration](Generate-tests-with-default-configuration.md)
