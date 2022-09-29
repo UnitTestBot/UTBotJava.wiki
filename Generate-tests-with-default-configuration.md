@@ -1,12 +1,8 @@
-# Generate tests with default configuration
-
 With UnitTestBot you can generate tests
 
 * for a package,
 * for a single class or a set of classes,
 * for a method or a set of methods.
-
-***
 
 ## How to generate and run tests with default configuration
 
@@ -19,6 +15,4 @@ Press Alt+Shift+U or right-click and choose Generate... > Tests with UnitTestBot
 
 Now you can see the resulting test class or classes in the Editor.
 
-***
-
-Note: if you re-generate the test for a given class or method, it will erase the previously generated test for this unit. To prevent this, rename or move the tests you want to keep. For more information see Test sources root.
+_Note:_ if you re-generate the test for a given class or method, it will erase the previously generated test for this unit. To prevent this, rename or move the tests you want to keep. For more information see Test sources root.
