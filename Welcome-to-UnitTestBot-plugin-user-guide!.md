@@ -2,7 +2,7 @@ Check out the table of contents and find the sections of interest,
 search for keywords or look through the guide to learn more
 about plugin features, available in IntelliJ IDEA.
 
-What's in the guide:
+**What's in the guide:**
 
 * [Install or update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin)
    * [Install from Marketplace in IntelliJ IDEA](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-marketplace-in-intellij-idea)
