@@ -24,7 +24,7 @@ _Notes:_
 This setting is inactive when you enable **Parameterized tests**.
 
 Please remember, that **Classes to be forcedly mocked** are mocked even if you choose to mock nothing or any other 
-mocking option. This behavior is necessary for correct test generation. See [**Force mocking static methods**](#Force mocking static methods) for more information.
+mocking option. This behavior is necessary for correct test generation. See [**Force mocking static methods**](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#force-mocking-static-methods) for more information.
 
 ***
 
