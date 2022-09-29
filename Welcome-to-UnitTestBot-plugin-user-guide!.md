@@ -38,7 +38,5 @@ What's in the guide:
 
 * [Get use of test results](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results)
    * [Explore test suites](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#explore-test-suites)
-      * [View clustered tests](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#view-clustered-tests)
-      * [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions)
    * [Run tests and view coverage](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#run-tests-and-view-coverage)
    * [Get SARIF reports](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports)
