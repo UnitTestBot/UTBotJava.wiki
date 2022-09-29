@@ -1,5 +1,3 @@
-# Install or update plugin
-
 Is it OK for you to **simply get the latest version** of UnitTestBot? Install it from [Marketplace in IntelliJ IDEA]
 (#Install from Marketplace in IntelliJ IDEA).
 
