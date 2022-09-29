@@ -1,16 +1,12 @@
-# Fine-tune test generation
-
 ## Сonfigure test generation according to your testing purposes
 
-* Are units [solitary or sociable](https://martinfowler.com/bliki/UnitTest.html)? Do you need mocking? What kind of 
+### Mocking settings
+
+Are units [solitary or sociable](https://martinfowler.com/bliki/UnitTest.html)? Do you need mocking? What kind of 
   mocking if necessary?<br>
 UnitTestBot uses [Mockito](https://site.mockito.org/) framework to control dependencies in 
   your code during testing. Choose what you need or rely on the defaults.
 
-***
-
-### Mocking settings
-***
 #### Mocking strategy
 
 In the **Generate Tests with UnitTestBot** window choose your **Mocking strategy**:
@@ -26,15 +22,11 @@ This setting is inactive when you enable **Parameterized tests**.
 Please remember, that **Classes to be forcedly mocked** are mocked even if you choose to mock nothing or any other 
 mocking option. This behavior is necessary for correct test generation. See [**Force mocking static methods**](#Force mocking static methods) for more information.
 
-***
-
 #### Mock static methods
 
 In the **Generate Tests with UnitTestBot** window you can choose to **Mock static methods**.
 
 This option became available with Mockito 3.4.0. You can mock static methods only if you choose to mock either package or class environment. If you mock nothing, you won't be able to mock static methods as well, except those which are forcedly mocked.
-
-***
 
 #### Force mocking static methods
 
@@ -45,8 +37,6 @@ When enabled, it overrides all the other mocking settings.
 It will mock the methods inside the **Classes to be forcedly mocked** even if the Mockito is not installed.
 
 Keep this setting enabled until you are a contributor and want to experiment with UnitTestBot code.
-
-***
 
 #### Classes to be forcedly mocked
 
@@ -63,11 +53,9 @@ You can add to this list. What should be forcedly mocked?
 
 Even if you choose to mock nothing or mock the package environment, please make sure to forcedly mock _random number generators_, *I/O operation*s and _loggers_ to get valid test results.
 
-***
-
-* Do you need to execute a single test method multiple times with different parameters?
-
 ### Parameterized tests
+
+Do you need to execute a single test method multiple times with different parameters?
 
 You can enable Parameterized tests in the **Generate Tests with UnitTestBot** window.
 
@@ -75,11 +63,9 @@ In UnitTestBot parameterized tests are available only for JUnit 5 and TestNG cho
 
 If this setting is enabled, you cannot choose **Mocking strategy**. **Do not mock** will be set as default.
 
-***
-
-* Would you like to collect and run tests using JUnit 4, JUnit 5 or TestNG?
-
 ### Testing framework
+
+Would you like to collect and run tests using JUnit 4, JUnit 5 or TestNG?
 
 In the **Generate Tests with UnitTestBot** window choose the necessary **Testing framework**: **JUnit 4**, **JUnit 5** or **TestNG**.
 
@@ -87,11 +73,9 @@ If you do not have some of them on your computer, UnitTestBot will install them 
 
 _Note:_ if you choose **JUnit 4,** you won't be able to activate **Parameterized tests**.
 
-***
-
-* Do you need to generate test methods in Kotlin for the source code written in Java or vice versa?
-
 ### Generated test language
+
+Do you need to generate test methods in Kotlin for the source code written in Java or vice versa?
 
 By default, UnitTestBot detects your source code language and generates test methods accordingly.
 
@@ -99,11 +83,9 @@ In **File** > **Settings...** > **Tools** > **UnitTestBot** you can choose **Gen
 
 Generating tests in Kotlin is an experimental feature for now.
 
-***
-
-* Choose a folder to store your test code.
-
 ### Test sources root
+
+Choose a folder to store your test code.
 
 For your first test generation with UnitTestBot choose the Test sources root manually in the **Generate Tests with UnitTestBot** window. UnitTestBot will remember your choice for future generations.
 
@@ -113,11 +95,9 @@ If the **Test sources root** directory _already contains hand-written tests_ or 
 
 If your project is built with Maven or Gradle, you will be able to choose only the pre-defined **Test sources root** options from the drop-down list due to a strict project directory layout. If necessary, please [define custom **Test sources root** via Gradle or Maven](https://www.jetbrains.com/help/idea/testing.html#add-test-root) by modifying the build file. If you use IntelliJ IDEA native build system you can mark any directory as [Test Sources Root](https://www.jetbrains.com/help/idea/testing.html#add-test-root).
 
-***
-
-* Choose methods, classes or packages you want to cover with tests.
-
 ### Generate tests for
+
+Choose methods, classes or packages you want to cover with tests.
 
 You can choose the scope for test generation both in the Project tool window or in the Editor.
 
@@ -126,8 +106,6 @@ You can choose the scope for test generation both in the Project tool window or 
   Project tool window or, alternatively, place the caret at the required class or method right in the Editor.<br>
 Then in the **Generate Tests with UnitTestBot** window tick the classes or methods you'd like to cover with tests.
 
-***
-
 ## Experiment with test generation to reach higher coverage
 
 There are ways to configure the inner process of test generation. They are mostly intended for contributors' use, but sometimes they may be helpful for common usage. Try them if you are not satisfied with test coverage. Please make sure you've _set everything back to defaults_ after finishing your experiments! Otherwise, you may have poor results during the next standard test generation.
@@ -135,8 +113,6 @@ There are ways to configure the inner process of test generation. They are mostl
 Before configuring these settings, get to know the shortest UnitTestBot overview ever:
 
 _UnitTestBot has a [dynamic symbolic execution](https://en.wikipedia.org/wiki/Symbolic_execution) engine in its core, complemented with a smart [fuzzing](https://en.wikipedia.org/wiki/Fuzzing) technique. Fuzzer tries to "guess" values, which allow UnitTestBot to enter as much branches as possible. Dynamic symbolic engine in its turn tries to "deduce" the same. UnitTestBot starts its work with a little bit of fuzzing, quickly generating inputs to cover some branches. Then the dynamic symbolic execution engine systematically explores the program's execution paths. It simultaneously executes the program on both the [concrete and the symbolic values](https://www.youtube.com/watch?v=QrtGOrSrVPQ&t=1008s). These two ways of execution guide each other, trying to reach all the possible branches._
-
-***
 
 ### Hanging test timeout (milliseconds per method)
 
@@ -147,13 +123,9 @@ Hanging test timeout is the limitation for the concrete execution process. Set t
 
 Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and set timeout in milliseconds — at 50 milliseconds intervals.
 
-***
-
 ### Test generation timeout (seconds per class)
 
 In the **Generate Tests with UnitTestBot** window you can set the timeout for _both the fuzzing process and the symbolic engine_ to generate tests for a given class.
-
-***
 
 ### Test generation method
 
@@ -163,13 +135,9 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the pr
 
 The closer the slider is to each method (**Fuzzing** or **Symbolic execution**) the more time you allocate for it.
 
-***
-
 ## Configure test behavior and appearance
 
 You can adjust the way the generated tests behave and look like.
-
-***
 
 ### Tests with exceptions
 
@@ -178,13 +146,9 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the be
 * **Fail** — tests that produce Runtime exceptions should fail.
 * **Pass** — tests that produce Runtime exceptions should pass (by inserting throwable assertion).
 
-***
-
 ### Overflow detection
 
 Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the approach to overflows: whether UnitTestBot should **Ignore overflows** or **Treat overflows** as errors.
-
-***
 
 ### Javadoc comment style
 
