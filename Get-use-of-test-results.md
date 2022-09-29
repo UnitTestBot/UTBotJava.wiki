@@ -1,5 +1,3 @@
-# Get use of test results
-
 To get the most out of UnitTestBot:
 
 * explore test suites
@@ -7,8 +5,6 @@ To get the most out of UnitTestBot:
 * run generated tests
 * view coverage
 * get SARIF reports
-
-***
 
 ## Explore test suites
 
@@ -34,8 +30,6 @@ Find the example below:
 ![Screenshot of UnitTestBot output structure, showing test suites](C:\Users\oWX1188628\Desktop\Structure.PNG)
 
 Dive into these suites to find test methods with detailed descriptions.
-
-***
 
 ### Read test descriptions
 
@@ -67,15 +61,11 @@ Usually looks like ```testMethodUnderTestName```. Sometimes it is accompanied by
 
 You can jump to the method-under-test from here too.
 
-***
-
 ### Run tests and view coverage
 
 There are multiple ways to [run tests](https://www.jetbrains.com/help/idea/performing-tests.html) and [view coverage](https://www.jetbrains.com/help/idea/code-coverage.html) in IntelliJ IDEA. All of them apply to UnitTestBot results — feel free to choose any.
 
 If you are not satisfied with coverage, try to [Experiment with test generation](Fine-tune test generation.md#Experiment with test generation to reach higher coverage).
-
-***
 
 ### Get SARIF reports
 
