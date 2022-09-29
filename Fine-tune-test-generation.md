@@ -22,14 +22,14 @@
 
 ## Сonfigure test generation according to your testing purposes
 
-* Are units [solitary or sociable](https://martinfowler.com/bliki/UnitTest.html)? Do you need mocking? What kind of 
-  mocking if necessary?<br>
-UnitTestBot uses [Mockito](https://site.mockito.org/) framework to control dependencies in 
-  your code during testing. Choose what you need or rely on the defaults.
-
 ***
 
 ### Mocking settings
+
+* Are your units [solitary or sociable](https://martinfowler.com/bliki/UnitTest.html)? Do you need mocking? What kind of 
+  mocking if necessary?<br>
+UnitTestBot uses [Mockito](https://site.mockito.org/) framework to control dependencies in 
+  your code during testing. Choose what you need or rely on the defaults.
 
 *** 
 
