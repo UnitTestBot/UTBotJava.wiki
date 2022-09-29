@@ -20,10 +20,6 @@ What's in the guide:
   
  * [Сonfigure test generation according to your testing purposes](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#%D1%81onfigure-test-generation-according-to-your-testing-purposes)
       * [Mocking settings](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mocking-settings)
-         * [Mocking strategy](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mocking-strategy)
-         * [Mock static methods](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mock-static-methods)
-         * [Force mocking static methods](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#force-mocking-static-methods)
-         * [Classes to be forcedly mocked](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#classes-to-be-forcedly-mocked)
       * [Parameterized tests](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#parameterized-tests)
       * [Testing framework](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#testing-framework)
       * [Generated test language](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#generated-test-language)
