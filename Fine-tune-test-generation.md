@@ -9,6 +9,8 @@ UnitTestBot uses [Mockito](https://site.mockito.org/) framework to control depen
 
 ### Mocking settings
 
+*** 
+
 #### Mocking strategy
 
 In the **Generate Tests with UnitTestBot** window choose your **Mocking strategy**:
