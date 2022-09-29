@@ -1,4 +1,4 @@
-### User guide
+### UnitTestBot plugin user guide
 * [Welcome to UnitTestBot plugin user guide!](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome-to-UnitTestBot-plugin-user-guide!)
 * [Install or update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin)
 * [Check system requirements](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements)
