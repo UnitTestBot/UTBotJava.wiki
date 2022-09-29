@@ -1,12 +1,8 @@
 UnitTestBot works with Windows, Linux, and macOS. In most cases you should not worry about the compatibility with your operational system.
 
-***
-
 ### To generate tests with UnitTestBot:
 
 You have to install IntelliJ IDEA (versions from 2022.1 to 2022.1.4 are supported).
-
-***
 
 ### To contribute to UnitTestBot project:
 You have to **install**
