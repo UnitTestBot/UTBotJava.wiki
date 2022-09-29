@@ -1,14 +1,13 @@
-### General
-
-* [Home](Home)
-
-### Installation
-
-* [IntelliJ IDEA plugin](intellij-idea-plugin)
+### User guide
+* [Welcome](Welcome.md)
+* [Install or update plugin](Install or update plugin.md)
+* [Check system requirements](Check system requirements.md)
+* [Generate tests with default configuration](Generate tests with default configuration.md)
+* [Fine-tune test generation](Fine-tune test generation.md)
+* [Get use of test results](Get use of test results.md)
 
 ### Usage
 
-* [Generate tests with plugin](generate-tests-with-plugin)
 * [Labels usage guidelines](Labels-usage-guidelines)
 * [Static code analysis with UTBotJava-action](Static-code-analysis-with-UTBotJava-action)
 * [RD for UTBotJava](RD-for-UTBotJava)
