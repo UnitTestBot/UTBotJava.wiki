@@ -69,7 +69,7 @@ Provide a super short test method description inside:
    The most common forbidden actions are:
    * working with files (read, write, create, delete),
    * connecting to sockets,
-   * invoking System.exit,
+   * invoking ```System.exit()```,
    * accessing system properties or JVM properties,
    * using reflection.
 
