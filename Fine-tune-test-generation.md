@@ -28,6 +28,7 @@
   mocking if necessary?<br>
 UnitTestBot uses [Mockito](https://site.mockito.org/) framework to control dependencies in 
   your code during testing. Choose what you need or rely on the defaults.
+Note: currently, mocking is not available if you allocate all the test generation time for **Fuzzing** (see [**Test generation method**](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#test-generation-method)).
 
 *** 
 
