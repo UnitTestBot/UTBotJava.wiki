@@ -58,28 +58,28 @@ Provide a super short test method description inside:
 * For TestNG: `@Test(description = "\<short description>")`<br>
 (For JUnit 4 there are no descriptions right in the annotations.)
 
-_**Disabled (or sandboxed) tests**_
+   _**Disabled (or sandboxed) tests**_
 
-Sometimes the tests with the @Disabled annotation and a stack trace appear in the output:
+   Sometimes the tests with the _@Disabled_ annotation and a stack trace appear in the output:
 
-@Disabled("Disabled due to sandbox")
+   ```@Disabled("Disabled due to sandbox")```
 
-Keep calm: it is a feature, not a bug. These tests were sandboxed, i.e. interrupted, because they tried to execute potentially unsafe code.
+   Keep calm: it is a feature, not a bug. These tests were sandboxed, i.e. interrupted, because they tried to execute potentially unsafe code.
 
-The most common forbidden actions are:
-* working with files (read, write, create, delete),
-* connecting to sockets,
-* invoking System.exit,
-* accessing system properties or JVM properties,
-* using reflection.
+   The most common forbidden actions are:
+   * working with files (read, write, create, delete),
+   * connecting to sockets,
+   * invoking System.exit,
+   * accessing system properties or JVM properties,
+   * using reflection.
 
-You can refer to the [Full list of permissions](https://docs.oracle.com/javase/1.5.0/docs/guide/security/spec/security-spec.doc3.html).
+   You can refer to the [Full list of permissions](https://docs.oracle.com/javase/1.5.0/docs/guide/security/spec/security-spec.doc3.html).
 
-You can add other permissions in ```~\.utbot\sandbox.policy```. Create this file manually.
+   You can add other permissions in ```~\.utbot\sandbox.policy```. Create this file manually.
 
-If you are sure you want the code to be executed as is (including the unsafe operations!) you can turn sandbox off: add ```AllPermission```  to ~\.utbot\sandbox.policy. Be careful!
+   If you are sure you want the code to be executed as is (including the unsafe operations!) you can turn sandbox off: add ```AllPermission```  to ~\.utbot\sandbox.policy. Be careful!
 
-If you remove the _@Disabled_ annotation and run the test, it will be run without creating a sandbox.
+   If you remove the _@Disabled_ annotation and run the test, it will be run without creating a sandbox.
 
 #### Test method name
 
