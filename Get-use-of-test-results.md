@@ -77,7 +77,7 @@ Provide a super short test method description inside:
 
    You can **add other permissions** in ```~\.utbot\sandbox.policy```. Create this file manually.
 
-   If you are sure you want the code to be executed as is (including the unsafe operations!) you can **turn sandboxing off**: add ```AllPermission```  to ~\.utbot\sandbox.policy. Be careful!
+   If you are sure you want the code to be executed as is (**including the unsafe operations!**) you can **turn sandboxing off**: add ```AllPermission```  to ~\.utbot\sandbox.policy. Be careful!
 
    If you remove the _@Disabled_ annotation and run the test, it will be run without creating a sandbox.
 
