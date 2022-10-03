@@ -47,7 +47,7 @@ Briefly describes test execution path.
 
 * See [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for configuring the **Plain 
   text** or **Structured via custom Javadoc tags** view.
-* [Render Javadoc comments](https://www.jetbrains.com/help/idea/working-with-code-documentation.html#toggle-rendered-view) to get clearer and structured view.
+* [Render Javadoc comments](https://www.jetbrains.com/help/idea/working-with-code-documentation.html#toggle-rendered-view) to get more clear and structured view.
 * Jump to the method-under-test right from the comment.
 
 #### Testing framework annotations
