@@ -58,11 +58,12 @@ Provide a super short test method description inside:
 * For TestNG: `@Test(description = "\<short description>")`<br>
 (For JUnit 4 there are no descriptions right in the annotations.)
 
-**Disabled (or sandboxed) tests**
+_**Disabled (or sandboxed) tests**_
 
 Sometimes the tests with the @Disabled annotation and a stack trace appear in the output:
 
 @Disabled("Disabled due to sandbox")
+
 Keep calm: it is a feature, not a bug. These tests were sandboxed, i.e. interrupted, because they tried to execute potentially unsafe code.
 
 The most common forbidden actions are:
