@@ -77,7 +77,7 @@ Provide a super short test method description inside:
 
    You can refer to the [Full list of permissions](https://docs.oracle.com/javase/1.5.0/docs/guide/security/spec/security-spec.doc3.html).
 
-   If you are sure you want the code to be executed as is (**including the unsafe operations!**) you can **turn sandboxing off**: add ```AllPermission```  to ~\.utbot\sandbox.policy. Be careful!
+   If you are sure you want the code to be executed as is (**including the unsafe operations!**) you can **turn sandboxing off**: add ```AllPermission```  to ```~\.utbot\sandbox.policy```. Be careful!
 
    If you remove the _@Disabled_ annotation and run the test, it will be run without creating a sandbox.
 
