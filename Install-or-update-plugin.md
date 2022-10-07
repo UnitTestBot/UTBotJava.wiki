@@ -3,12 +3,11 @@
 * [How to update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-update-plugin)
 * [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-update-plugin)
 
-Is it OK for you to **simply get the latest version** of UnitTestBot? Install it from [Marketplace in IntelliJ IDEA]
-(https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-marketplace-in-intellij-idea).
+Is it OK for you to **simply get the latest version** of UnitTestBot? Install it from [Marketplace in IntelliJ IDEA](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-marketplace-in-intellij-idea).
 
 Do you want to **manually choose the build**? Install the plugin from the [downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive).
 
-The same approach is applicable for **[updating](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-update-plugin)** the plugin.
+The same approach is applicable for [updating](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-update-plugin) the plugin.
 
 ***
 
