@@ -138,5 +138,3 @@ Usefull:
     Do not spend time on it until:
     - Cyclic dependencies removed from UtModels
     - Kotlinx.serialization is used 
-
-    P.S. see [this](https://confluence-msc.rnd.huawei.com/pages/viewpage.action?pageId=185665825)
