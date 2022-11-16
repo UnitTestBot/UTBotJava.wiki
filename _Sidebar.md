@@ -1,6 +1,6 @@
 ### UnitTestBot plugin user guide
 * [Welcome to UnitTestBot plugin user guide!](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome-to-UnitTestBot-plugin-user-guide!)
-    * [Install or update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin)
+* [Install or update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin)
 * [Check system requirements](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements)
 * [Generate tests with default configuration](https://github.com/UnitTestBot/UTBotJava/wiki/Generate-tests-with-default-configuration)
 * [Fine-tune test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation)
