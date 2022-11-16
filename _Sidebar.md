@@ -10,7 +10,7 @@
 
 * [Labels usage guidelines](Labels-usage-guidelines)
 * [Static code analysis with UTBotJava-action](Static-code-analysis-with-UTBotJava-action)
-* [RD for UTBotJava](RD-for-UTBotJava)
+* [RD for UTBotJava](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/RD%20for%20UnitTestBot.md)
 
 ### CI
 
