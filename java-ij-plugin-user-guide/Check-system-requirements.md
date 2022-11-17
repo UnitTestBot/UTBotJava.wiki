@@ -2,7 +2,8 @@ UnitTestBot works with Windows, Linux, and macOS. In most cases you should not w
 
 ### To generate tests with UnitTestBot:
 
-You have to install IntelliJ IDEA (versions from 2022.1 to 2022.2.3 are supported).
+You have to install IntelliJ IDEA (versions from 2022.1 to 2022.2.3 are supported).<br>
+It is OK to have JDK 8 or later installed.
 
 ### To contribute to UnitTestBot project:
 You have to **install**
@@ -23,8 +24,10 @@ You also need to **configure development environment**:
 
 - Project SDK  (1) and Gradle SDK (2) should be set to JDK 11:
 
-(1) **IntelliJ IDEA** > **File** > **Project Structure** > **Project Settings** > **Project** > **SDK**,
+(1) In you IntelliJ IDEA click **File** > **Project Structure**, choose **Project Settings** > **Project** and set 
+**SDK** to JDK 11,
 
-(2) **IntelliJ IDEA** > **File** > **Settings...** > **Build, Execution, Deployment** > **Build Tools** > **Gradle**.
+(2) In your IntelliJ IDEA click **File** > **Settings...**, choose **Build, Execution, Deployment** > **Build Tools** > 
+**Gradle** and set **Gradle JVM** to JDK 11.
 
 _Note:_ if the environment variables lead to unsupported JDK or Kotlin versions, you won't be able to build the UnitTestBot project.
