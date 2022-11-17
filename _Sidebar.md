@@ -15,6 +15,8 @@
 
 # Contributor guides
 
+(redirect to `/docs` in main repo)
+
 ## General info
 
 * [Contributing guide](https://github.com/UnitTestBot/UTBotJava/blob/main/CONTRIBUTING.md)
