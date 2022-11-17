@@ -1,6 +1,6 @@
 # Welcome to UnitTestBot Wiki!
 
-It is the place we introduce the UnitTestBot info — for both users and contributors. Have a look at the sidebar and find what you need.
+It is the place we introduce the UnitTestBot info — for both users and contributors.<br>Have a look at the sidebar and find what you need.
 
 
 ## Check popular links
