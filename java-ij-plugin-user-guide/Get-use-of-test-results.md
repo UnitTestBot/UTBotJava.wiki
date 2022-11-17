@@ -117,7 +117,7 @@ You can find SARIF reports in the ```resources``` directory near **Test sources 
 
 #### How to inspect errors with SARIF report visualizer
 
-If test generation reveals the errors in your code, they are registered in the SARIF report. IntelliJ IDEA 
+If test generation reveals errors in your code, they are registered in the SARIF report. IntelliJ IDEA 
 automatically opens the **Problems** tool window showing the detected errors.
 
 In **Problems**:
