@@ -22,7 +22,7 @@
 * [Contributing guide](https://github.com/UnitTestBot/UTBotJava/blob/main/CONTRIBUTING.md)
 * [Developer guide](https://github.com/UnitTestBot/UTBotJava/blob/main/DEVNOTE.md)
 * [Naming and labeling conventions](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/Conventions.md)
-* [Interprocess debugging](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/InterProcessDebugging.md)
+* [Interprocess debugging](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/InterProcessDebugging.md)⭐
 
 ## Continuous integration
 
