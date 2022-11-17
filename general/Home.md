@@ -2,7 +2,6 @@
 
 It is the place we introduce the UnitTestBot info — for both users and contributors. Have a look at the sidebar and find what you need.
 
-***
 
 ## Check popular links
 
@@ -16,7 +15,6 @@ It is the place we introduce the UnitTestBot info — for both users and contrib
 
 * New [releases](https://github.com/UnitTestBot/UTBotJava/releases)
 
-***
 
 ## Keep track of doc updates
 
