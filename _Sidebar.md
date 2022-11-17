@@ -1,19 +1,41 @@
-### UnitTestBot plugin user guide
-* [Welcome to UnitTestBot plugin user guide!](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome-to-UnitTestBot-plugin-user-guide!)
+# User guides
+
+## IntelliJ IDEA plugin
+
+* [Welcome](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome-to-UnitTestBot-plugin-user-guide!)
 * [Install or update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin)
 * [Check system requirements](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements)
 * [Generate tests with default configuration](https://github.com/UnitTestBot/UTBotJava/wiki/Generate-tests-with-default-configuration)
 * [Fine-tune test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation)
 * [Get use of test results](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results)
 
-### Usage
+## GitHub Action
 
-* [Labels usage guidelines](Labels-usage-guidelines)
-* [Static code analysis with UTBotJava-action](Static-code-analysis-with-UTBotJava-action)
-* [RD for UTBotJava](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/RD%20for%20UnitTestBot.md)
+* [Static code analysis with GitHub Action](https://github.com/UnitTestBot/UTBotJava/wiki/Static-code-analysis-with-UTBotJava-action)
 
-### CI
+# Contributor guides
 
-* [CI in UTBot Java](ci-in-utbot-java)
-* [Docker for UTBot Java](docker-for-utbot-java)
-* [SSH session with GitHub agent](ssh-session-with-github-agent)
+## General info
+
+* [Contributing guide](https://github.com/UnitTestBot/UTBotJava/blob/main/CONTRIBUTING.md)
+* [Developer guide](https://github.com/UnitTestBot/UTBotJava/blob/main/DEVNOTE.md)
+* [Naming and labeling conventions](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/Conventions.md)
+* [Interprocess debugging](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/InterProcessDebugging.md)
+
+## Continuous integration
+
+* [CI in UnitTestBot Java](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/ci/ci-in-utbot-java.md)
+* [Docker for UnitTestBot Java](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/ci/docker-for-utbot-java.md)
+* [SSH session with GitHub agent](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/ci/ssh-session-with-github-agent.md)
+
+## Design docs
+
+* [Android Studio support](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/AndroidStudioSupport.md)
+* [Assumption mechanism](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/AssumptionsMechanism.md)
+* [Choosing language specific IDE](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/ChoosingLanguageSpecificIDE.md)
+* [Night statistics monitoring](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/NightStatisticsMonitoring.md)
+* [RD for UnitTestBot](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/RD%20for%20UnitTestBot.md)
+* [Sandboxing](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/Sandboxing.md)
+* [Speculative field non-nullability assumptions](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/SpeculativeFieldNonNullability.md)
+* [UtUtils class](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/UtUtilsClass.md)
+* [UnitTestBot Family changes](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/UtbotFamilyChanges.md)
