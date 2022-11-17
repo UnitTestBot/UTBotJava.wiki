@@ -185,6 +185,8 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the pr
 
 The closer the slider is to each method (**Fuzzing** or **Symbolic execution**) the more time you allocate for it.
 
+The default proportion is **Fuzzing (5%) — Symbolic execution (95%)**.
+
 ***
 
 ## Configure test behavior and appearance
