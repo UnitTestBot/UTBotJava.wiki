@@ -9,6 +9,7 @@
 * [Get SARIF reports](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports)
    * [What is SARIF?](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#what-is-sarif)
    * [How to get SARIF report in UnitTestBot](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#how-to-get-sarif-report-in-unittestbot)
+   * [How to inspect errors with SARIF report visualizer](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#how-to-inspect-errors-with-SARIF-report-visualizer)
 
 ## Explore test suites
 
