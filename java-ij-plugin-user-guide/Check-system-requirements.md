@@ -28,6 +28,6 @@ You also need to **configure development environment**:
 **SDK** to JDK 11,
 
 (2) In your IntelliJ IDEA click **File** > **Settings...**, choose **Build, Execution, Deployment** > **Build Tools** > 
-**Gradle** and set **Gradle JVM** to JDK 11.
+**Gradle** and set **Gradle&nbsp;JVM** to JDK 11.
 
 _Note:_ if the environment variables lead to unsupported JDK or Kotlin versions, you won't be able to build the UnitTestBot project.
