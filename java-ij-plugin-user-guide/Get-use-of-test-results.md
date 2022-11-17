@@ -112,4 +112,14 @@ By default, UnitTestBot creates SARIF reports for each test generation.
 
 _Note:_ if you enable **Parameterized tests** in the **Generate Tests with UnitTestBot** window, SARIF report is unavailable for now.
 
-You can find SARIF reports in the ```resources``` directory near **Test sources root**. 
+You can find SARIF reports in the ```resources``` directory near **Test sources root**.
+
+#### How to inspect errors with SARIF report visualizer
+
+If test generation reveals the errors in your code, they are registered in the SARIF report. IntelliJ IDEA 
+automatically opens the **Problems** tool window showing the detected errors.
+
+In **Problems**:
+
+* click each error and press the buttons with a yellow light bulb to View generated test or Analyze stack trace,
+* double-click the error to navigate to a corresponding fragment in your source code.
