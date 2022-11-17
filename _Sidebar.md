@@ -32,7 +32,7 @@
 
 * [Android Studio support](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/AndroidStudioSupport.md)
 * [Assumption mechanism](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/AssumptionsMechanism.md)
-* [Choosing language specific IDE](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/ChoosingLanguageSpecificIDE.md)
+* [Choosing language-specific IDE](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/ChoosingLanguageSpecificIDE.md)
 * [Night statistics monitoring](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/NightStatisticsMonitoring.md)
 * [RD for UnitTestBot](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/RD%20for%20UnitTestBot.md)
 * [Sandboxing](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/Sandboxing.md)
