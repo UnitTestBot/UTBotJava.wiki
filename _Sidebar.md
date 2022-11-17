@@ -11,7 +11,7 @@
 
 ## GitHub Action
 
-* [Static code analysis with GitHub Action](https://github.com/UnitTestBot/UTBotJava/wiki/Static-code-analysis-with-UTBotJava-action)
+* [Static code analysis with UnitTestBot Java](https://github.com/UnitTestBot/UTBotJava/wiki/Static-code-analysis-with-UTBotJava-action)
 
 # Contributor guides
 
