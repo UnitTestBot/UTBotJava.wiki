@@ -47,4 +47,6 @@ Note: before updating, please remove the previous version of the plugin. See [Ho
 
 
 ## How to uninstall plugin
+
+
 Go to **File** > **Settings** > **Plugins** and choose **Installed**. Find UnitTestBot plugin and choose the gear icon to the right of the plugin name. Click **Uninstall**, then click **Apply**. Restart if prompted.
