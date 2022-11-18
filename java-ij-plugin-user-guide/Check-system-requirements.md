@@ -33,7 +33,7 @@ In you IntelliJ IDEA, click **File** > **Project Structure**, choose **Project S
 
 [[/images/install-or-update/gradle-sdk.PNG|Gradle SDK]]
 
-(2) In your IntelliJ IDEA, click **File** > **Settings**, choose **Build, Execution, Deployment** > **Build Tools** > 
+In your IntelliJ IDEA, click **File** > **Settings**, choose **Build, Execution, Deployment** > **Build Tools** > 
 **Gradle** and set **Gradle&nbsp;JVM** to JDK 11.
 
 _Note:_ if the environment variables lead to unsupported JDK or Kotlin versions, you won't be able to build the UnitTestBot project.
