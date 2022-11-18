@@ -215,8 +215,7 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the ap
 ### Enable Summaries Generation
 
 Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to generate summaries if you want UnitTestBot to provide 
-you with detailed test descriptions — see how to [Read test descriptions](https://github.
-com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information. You can also 
+you with detailed test descriptions — see how to [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information. You can also 
 choose the [style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for them.
 
 ***
