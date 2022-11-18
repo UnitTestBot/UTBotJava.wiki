@@ -39,8 +39,8 @@ To check if UnitTestBot is enabled, go to **File** > **Settings** > **Plugins** 
 Go to **File** > **Settings** > **Plugins**, choose **Installed** and update UnitTestBot if available.<br>
 _Note:_ the unused libraries will be removed automatically, there is no need to uninstall the previous version of the plugin.
 
-* To _choose the version_, you can manually download the archived build and install it as described in [Install from 
-  downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive).<br>
+* To _choose the version_, you can manually download the archived build and install it as described in the [Install from 
+  downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive) section.<br>
 Note: before updating, please remove the previous version of the plugin. See [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-uninstall-plugin).
 
 
