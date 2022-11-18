@@ -77,8 +77,11 @@ Keep this setting enabled until you are a contributor and want to experiment wit
 If you chose to **Force mocking static methods**, you'll see four classes among **Classes to be forcedly mocked**, which are always here:
 
 ```java.util.Random```
+
 ```org.slf4j.Logger```
+
 ```org.slf4j.LoggerFactory```
+
 ```org.utbot.api.mock.UtMock```
 
 They must be mocked for correct test generation.
