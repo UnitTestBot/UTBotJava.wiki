@@ -132,7 +132,7 @@ Generating tests in Kotlin is an experimental feature for now.
 
 ### Test sources root
 
-For your first test generation with UnitTestBot choose the Test sources root manually in the **Generate Tests with UnitTestBot** window. UnitTestBot will remember your choice for future generations.
+For your first test generation with UnitTestBot choose the **Test sources root** manually in the **Generate Tests with UnitTestBot** window. UnitTestBot will remember your choice for future generations.
 
 If you _re-generate_ the test for a given class or method, it will _erase the previously generated test_ for this unit. To prevent this, rename or move the tests you want to keep.
 
