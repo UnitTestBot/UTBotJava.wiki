@@ -210,6 +210,13 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the ap
 
 ***
 
+### Enable Summaries Generation
+
+Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to generate summaries if you want UnitTestBot to provide 
+you with detailed test descriptions — see how to [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information.
+
+***
+
 ### Javadoc comment style
 
 Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the style for test descriptions:
@@ -217,6 +224,12 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the st
 * **Structured via custom Javadoc tags** — UnitTestBot uses custom Javadoc tags to concisely describe test execution path.
 * **Plain text** — UnitTestBot briefly describes test execution path in plain text.
 
-For more information and illustrations see Read test descriptions.
+For more information and illustrations see [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions).
 
 _Note:_ currently, the feature works only for symbolic execution engine, so make sure you've allocated all the time to **Symbolic execution** in **Test generation method**.
+
+***
+
+### Display detected errors on the Problems tool window
+
+Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to **Display detected errors on the Problems tool window** if you want your IntelliJ IDEA to automatically show you errors, registered in the [SARIF report](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports) during test generation.
