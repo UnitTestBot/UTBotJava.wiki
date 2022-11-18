@@ -34,7 +34,9 @@ about plugin features, available in IntelliJ IDEA.
    * [Configure test behavior and appearance](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#configure-test-behavior-and-appearance)
       * [Tests with exceptions](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#tests-with-exceptions)
       * [Overflow detection](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#overflow-detection)
+      * [Enable Summaries Generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#enable-summaries-generation)
       * [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style)
+      * [Display detected errors on the Problems tool window](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#display-detected-errors-on-the-problems-tool-window)
 
 * [Get use of test results](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results)
    * [Explore test suites](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#explore-test-suites)
