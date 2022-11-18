@@ -62,7 +62,7 @@ This option became available with Mockito 3.4.0. You can mock static methods onl
 
 #### Force mocking static methods
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to **Force mocking static methods**.
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to **Force mocking static methods**.
 
 When enabled, it overrides all the other mocking settings.
 
@@ -122,7 +122,7 @@ _Note:_ if you choose **JUnit 4,** you won't be able to activate **Parameterized
 
 By default, UnitTestBot detects your source code language and generates test methods accordingly.
 
-In **File** > **Settings...** > **Tools** > **UnitTestBot** you can choose **Generated test language** to generate test methods in Java or Kotlin regardless of your source code language.
+In **File** > **Settings** > **Tools** > **UnitTestBot** you can choose **Generated test language** to generate test methods in Java or Kotlin regardless of your source code language.
 
 Generating tests in Kotlin is an experimental feature for now.
 
@@ -172,7 +172,7 @@ The symbolic engine generates parameters for the concrete execution — executin
 Hanging test timeout is the limitation for the concrete execution process. Set this timeout to define which test is 
 "hanging". Increase it to test the time-consuming method or decrease if the execution speed is critical for you.
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and set timeout in milliseconds — at 50 milliseconds intervals.
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and set timeout in milliseconds — at 50 milliseconds intervals.
 
 ***
 
@@ -186,7 +186,7 @@ In the **Generate Tests with UnitTestBot** window you can set the timeout for _b
 
 UnitTestBot starts its work with **Fuzzing**, switching to **Symbolic execution** later.
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the proportion of time allocated for each of these two methods within **Test generation timeout** per class.
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the proportion of time allocated for each of these two methods within **Test generation timeout** per class.
 
 The closer the slider is to each method (**Fuzzing** or **Symbolic execution**) the more time you allocate for it.
 
@@ -202,7 +202,7 @@ You can adjust the way the generated tests behave and look like.
 
 ### Tests with exceptions
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the behavior for the tests with exceptions:
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the behavior for the tests with exceptions:
 
 * **Fail** — tests that produce Runtime exceptions should fail.
 * **Pass** — tests that produce Runtime exceptions should pass (by inserting throwable assertion).
@@ -211,13 +211,13 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the be
 
 ### Overflow detection
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the approach to overflows: whether UnitTestBot should **Ignore overflows** or **Treat overflows** as errors.
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the approach to overflows: whether UnitTestBot should **Ignore overflows** or **Treat overflows** as errors.
 
 ***
 
 ### Enable Summaries Generation
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to generate summaries if you want UnitTestBot to provide 
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to generate summaries if you want UnitTestBot to provide 
 you with detailed test descriptions — see how to [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information. You can also 
 choose the [style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for them.
 
@@ -227,7 +227,7 @@ _Note:_ currently, the feature is available only for generating tests in Java (n
 
 ### Javadoc comment style
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the style for test descriptions:
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the style for test descriptions:
 
 * **Structured via custom Javadoc tags** — UnitTestBot uses custom Javadoc tags to concisely describe test execution path.
 * **Plain text** — UnitTestBot briefly describes test execution path in plain text.
@@ -240,4 +240,4 @@ _Note:_ currently, the feature works only for symbolic execution engine, so make
 
 ### Display detected errors on the Problems tool window
 
-Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to **Display detected errors on the Problems tool window** if you want your IntelliJ IDEA to automatically show you errors, registered in the [SARIF report](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports) during test generation.
+Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to **Display detected errors on the Problems tool window** if you want your IntelliJ IDEA to automatically show you errors, registered in the [SARIF report](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports) during test generation.
