@@ -12,7 +12,7 @@ The same approach is applicable for [updating](https://github.com/UnitTestBot/UT
 
 ## Install from Marketplace in IntelliJ IDEA
 
-[[/images/install-or-update/install_from_marketplace.png|Installing UnitTestBot from IntelliJ Idea Marketplace]]
+[[/images/install-or-update/install_from_marketplace.PNG|Installing UnitTestBot from IntelliJ Idea Marketplace]]
 
 1. In your IntelliJ IDEA, go to **File** > **Settings** > **Plugins** and choose **Marketplace**.
 2. In the search field, type _UnitTestBot_ — you'll see the UnitTestBot plugin page.
