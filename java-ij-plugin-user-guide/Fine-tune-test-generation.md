@@ -221,6 +221,8 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to gen
 you with detailed test descriptions — see how to [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information. You can also 
 choose the [style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for them.
 
+_Note:_ currently, the feature is available only for generating tests in Java (not in Kotlin).
+
 ***
 
 ### Javadoc comment style
