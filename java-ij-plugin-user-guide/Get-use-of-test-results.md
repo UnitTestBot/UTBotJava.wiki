@@ -15,9 +15,9 @@
 
 ### View clustered tests
 
-Even before running tests you have them clustered into suites. Analyze them to see failing tests, explicitly thrown exceptions, and successful executions.
+If generating summaries is [enabled](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#enable-summaries-generation) in UnitTestBot settings, you have the generated tests clustered into suites. Analyze these suites to see failing tests, explicitly thrown exceptions, and successful executions.
 
-These clusters are marked as _Regions_ in test source code. To view all the suites at once and navigate between them, press **Alt+7** to open Structure tool window.
+These suites are marked as _Regions_ in test source code. To view all the suites at once and navigate between them, press **Alt+7** to open Structure tool window.
 
 The typical suites are:
 
