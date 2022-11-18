@@ -40,8 +40,8 @@ Go to **File** > **Settings** > **Plugins**, choose **Installed** and update Uni
 _Note:_ the unused libraries will be removed automatically, there is no need to uninstall the previous version of the plugin.
 
 * To _choose the version_, you can manually download the archived build and install it as described in [Install from 
-  downloaded archive](#Install from downloaded archive).<br>
-Note: before updating, please remove the previous version of the plugin. See [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive).
+  downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive).<br>
+Note: before updating, please remove the previous version of the plugin. See [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-uninstall-plugin).
 
 
 ## How to uninstall plugin
