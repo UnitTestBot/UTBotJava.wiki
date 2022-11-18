@@ -18,4 +18,4 @@ It is the place we introduce the UnitTestBot info — for both users and contrib
 
 ## Keep track of doc updates
 
-You won't miss the latest docs with the ⭐ symbol in the sidebar.
+Find the latest docs with the ⭐ symbol in the sidebar.
