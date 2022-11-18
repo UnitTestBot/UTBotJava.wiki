@@ -22,10 +22,16 @@ You also need to **configure development environment**:
 
 - ```KOTLIN_HOME``` environment variable should contain the path to the ```kotlinc``` folder of Kotlin (1.7.0 or later) installation directory.
 
-- Project SDK  (1) and Gradle SDK (2) should be set to JDK 11:
+- Project SDK should be set to JDK 11:
 
-(1) In you IntelliJ IDEA, click **File** > **Project Structure**, choose **Project Settings** > **Project** and set 
+[[/images/install-or-update/project-sdk.PNG|Project SDK]]
+
+In you IntelliJ IDEA, click **File** > **Project Structure**, choose **Project Settings** > **Project** and set 
 **SDK** to JDK 11,
+
+- Gradle SDK should be set to JDK 11:
+
+[[/images/install-or-update/gradle-sdk.PNG|Gradle SDK]]
 
 (2) In your IntelliJ IDEA, click **File** > **Settings**, choose **Build, Execution, Deployment** > **Build Tools** > 
 **Gradle** and set **Gradle&nbsp;JVM** to JDK 11.
