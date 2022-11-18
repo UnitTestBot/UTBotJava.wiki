@@ -12,7 +12,7 @@ The same approach is applicable for [updating](https://github.com/UnitTestBot/UT
 
 ## Install from Marketplace in IntelliJ IDEA
 
-[[/images/install-or-update/install_from_marketplace_sec.png|MYIMAGE]]
+[[/images/install-or-update/install_from_marketplace_sec.png|Installing from Marketplace]]
 
 1. In your IntelliJ IDEA, go to **File** > **Settings** > **Plugins** and choose **Marketplace**.
 2. In the search field, type _UnitTestBot_ — you'll see the UnitTestBot plugin page.
@@ -23,7 +23,7 @@ To check if UnitTestBot is enabled, go to **File** > **Settings** > **Plugins** 
 
 ## Install from downloaded archive
 
-
+[[/images/install-or-update/install_from_disk_sec.PNG|Installing from disk]]
 
 1. To get the latest stable build of UnitTestBot, go to [GitHub](https://github.com/UnitTestBot/UTBotJava/releases), 
    scroll through the release notes and click **Assets**.<br>
@@ -39,7 +39,7 @@ To check if UnitTestBot is enabled, go to **File** > **Settings** > **Plugins** 
 
 ## How to update plugin
 
-
+[[/images/install-or-update/update_sec.PNG|Updating plugin]]
 
 * To _simply get the latest version_, you can update plugin in your IntelliJ IDEA.<br>
 Go to **File** > **Settings** > **Plugins**, choose **Installed** and update UnitTestBot if available.<br>
@@ -52,8 +52,6 @@ Note: before updating, please remove the previous version of the plugin. See [Ho
 
 ## How to uninstall plugin
 
-
+[[/images/install-or-update/uninstall_sec.PNG|Uninstalling plugin]]
 
 Go to **File** > **Settings** > **Plugins** and choose **Installed**. Find UnitTestBot plugin and choose the gear icon to the right of the plugin name. Click **Uninstall**, then click **Apply**. Restart if prompted.
-
-TEST
