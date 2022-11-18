@@ -18,7 +18,9 @@
 * [Configure test behavior and appearance](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#configure-test-behavior-and-appearance)
    * [Tests with exceptions](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#tests-with-exceptions)
    * [Overflow detection](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#overflow-detection)
+   * [Enable Summaries Generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#enable-summaries-generation)
    * [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style)
+   * [Display detected errors on the Problems tool window](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#display-detected-errors-on-the-problems-tool-window)
 
 ## Сonfigure test generation according to your testing purposes
 
@@ -213,7 +215,9 @@ Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose the ap
 ### Enable Summaries Generation
 
 Go to **File** > **Settings...** > **Tools** > **UnitTestBot** and choose to generate summaries if you want UnitTestBot to provide 
-you with detailed test descriptions — see how to [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information.
+you with detailed test descriptions — see how to [Read test descriptions](https://github.
+com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information. You can also 
+choose the [style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for them.
 
 ***
 
