@@ -95,7 +95,7 @@ You can jump to the method-under-test from here too.
 
 There are multiple ways to [run tests](https://www.jetbrains.com/help/idea/performing-tests.html) and [view coverage](https://www.jetbrains.com/help/idea/code-coverage.html) in IntelliJ IDEA. All of them apply to UnitTestBot results — feel free to choose any.
 
-If you are not satisfied with coverage, try to [Experiment with test generation](Fine-tune test generation.md#Experiment with test generation to reach higher coverage).
+If you are not satisfied with coverage, try to [Experiment with test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#experiment-with-test-generation-to-reach-higher-coverage).
 
 ### Get SARIF reports
 
