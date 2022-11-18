@@ -12,7 +12,7 @@ The same approach is applicable for [updating](https://github.com/UnitTestBot/UT
 
 ## Install from Marketplace in IntelliJ IDEA
 
-![](https://github.com/UnitTestBot/UTBotJava.wiki/blob/d2bc9c6b05cf2e5964fc29e417282df25724ad84/images/install-or-update/install_from_marketplace.PNG)
+[[/images/install-or-update/install_from_marketplace.PNG]]
 
 1. In your IntelliJ IDEA, go to **File** > **Settings** > **Plugins** and choose **Marketplace**.
 2. In the search field, type _UnitTestBot_ — you'll see the UnitTestBot plugin page.
