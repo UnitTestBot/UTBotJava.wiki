@@ -122,5 +122,5 @@ automatically opens the **Problems** tool window showing the detected errors.
 
 In **Problems**:
 
-* click each error and press the buttons with a yellow light bulb to View generated test or Analyze stack trace,
+* click each error and press the buttons with a yellow light bulb to **View generated test** or **Analyze stack trace**,
 * double-click the error to navigate to a corresponding fragment in your source code.
