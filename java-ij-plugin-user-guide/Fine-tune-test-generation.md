@@ -98,6 +98,8 @@ Even if you choose to mock nothing or mock the package environment, please make 
 
 You can enable Parameterized tests in the **Generate Tests with UnitTestBot** window.
 
+[[/images/fine-tune-test-gen/parameterized.PNG|Enabling parameterization]]
+
 In UnitTestBot parameterized tests are available only for JUnit 5 and TestNG chosen as the testing framework. UnitTestBot does not support parameterization for JUnit 4.
 
 If this setting is enabled, you cannot choose **Mocking strategy**. **Do not mock** will be set as default.
@@ -109,6 +111,8 @@ If this setting is enabled, you cannot choose **Mocking strategy**. **Do not moc
 ### Testing framework
 
 In the **Generate Tests with UnitTestBot** window choose the necessary **Testing framework**: **JUnit 4**, **JUnit 5** or **TestNG**.
+
+[[/images/fine-tune-test-gen/testing-framework.PNG|Choosing testing framework]]
 
 If you do not have some of them on your computer, UnitTestBot will install them for you.
 
@@ -124,6 +128,8 @@ By default, UnitTestBot detects your source code language and generates test met
 
 In **File** > **Settings** > **Tools** > **UnitTestBot** you can choose **Generated test language** to generate test methods in Java or Kotlin regardless of your source code language.
 
+[[/images/fine-tune-test-gen/test-language.PNG|Choosing generated test language]]
+
 Generating tests in Kotlin is an experimental feature for now.
 
 ***
@@ -133,6 +139,8 @@ Generating tests in Kotlin is an experimental feature for now.
 ### Test sources root
 
 For your first test generation with UnitTestBot choose the **Test sources root** manually in the **Generate Tests with UnitTestBot** window. UnitTestBot will remember your choice for future generations.
+
+[[/images/fine-tune-test-gen/test-sources-root.PNG|Choosing test sources root]]
 
 If you _re-generate_ the test for a given class or method, it will _erase the previously generated test_ for this unit. To prevent this, rename or move the tests you want to keep.
 
@@ -149,9 +157,14 @@ If your project is built with Maven or Gradle, you will be able to choose only t
 You can choose the scope for test generation both in the Project tool window or in the Editor.
 
 * If you need to _generate tests for a package or a set of classes_, you can choose them all at once in the Project tool window.
+
+[[/images/fine-tune-test-gen/generate-for-classes.PNG|Generating tests for classes]]
+
 * If you want to _specify methods_ to be covered with tests inside the given class, you can choose the class in the 
   Project tool window or, alternatively, place the caret at the required class or method right in the Editor.<br>
 Then in the **Generate Tests with UnitTestBot** window tick the classes or methods you'd like to cover with tests.
+
+[[/images/fine-tune-test-gen/generate-for-methods.PNG|Generating tests for methods]]
 
 ***
 
