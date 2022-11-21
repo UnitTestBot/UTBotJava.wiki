@@ -1,4 +1,4 @@
-* [Сonfigure test generation according to your testing purposes](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#%D1%81onfigure-test-generation-according-to-your-testing-purposes)
+* [Configure test generation according to your testing purposes](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#%D1%81onfigure-test-generation-according-to-your-testing-purposes)
    * [Mocking settings](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mocking-settings)
       * [Mocking strategy](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mocking-strategy)
       * [Mock static methods](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#mock-static-methods)
@@ -22,7 +22,7 @@
    * [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style)
    * [Display detected errors on the Problems tool window](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#display-detected-errors-on-the-problems-tool-window)
 
-## Сonfigure test generation according to your testing purposes
+## Configure test generation according to your testing purposes
 
 ### Mocking settings
 
@@ -43,6 +43,8 @@ In the **Generate Tests with UnitTestBot** window choose your **Mocking strategy
 * **Mock everything outside the package** — Mock everything around the current package except the system classes.
 * **Mock everything outside the class** — Mock everything around the target class except the system classes.
 
+[[/images/fine-tune-test-gen/mocking-strategy.PNG|Choosing mocking strategy]]
+
 _Notes:_
 
 This setting is inactive when you enable **Parameterized tests**.
@@ -58,11 +60,15 @@ In the **Generate Tests with UnitTestBot** window you can choose to **Mock stati
 
 This option became available with Mockito 3.4.0. You can mock static methods only if you choose to mock either package or class environment. If you mock nothing, you won't be able to mock static methods as well, except those which are forcedly mocked.
 
+[[/images/fine-tune-test-gen/mock-static-methods.PNG|Mocking static methods]]
+
 ***
 
 #### Force mocking static methods
 
 Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to **Force mocking static methods**.
+
+[[/images/fine-tune-test-gen/force-mocking.PNG|Force mocking static methods]]
 
 When enabled, it overrides all the other mocking settings.
 
@@ -76,13 +82,7 @@ Keep this setting enabled until you are a contributor and want to experiment wit
 
 If you chose to **Force mocking static methods**, you'll see four classes among **Classes to be forcedly mocked**, which are always here:
 
-```java.util.Random```
-
-```org.slf4j.Logger```
-
-```org.slf4j.LoggerFactory```
-
-```org.utbot.api.mock.UtMock```
+[[/images/fine-tune-test-gen/classes-force-mocking.PNG|Classes to be forcedly mocked]]
 
 They must be mocked for correct test generation.
 
@@ -136,7 +136,7 @@ For your first test generation with UnitTestBot choose the **Test sources root**
 
 If you _re-generate_ the test for a given class or method, it will _erase the previously generated test_ for this unit. To prevent this, rename or move the tests you want to keep.
 
-If the **Test sources root** directory _already contains hand-written tests_ or tests created with IntelliJ IDEA [Create Test](https://www.jetbrains.com/help/idea/create-tests.html) feature, make sure to rename or move these tests. UnitTestBot will _overwrite_ them, if they have the same names as the generated ones.
+If the **Test sources root** directory _already contains handwritten tests_ or tests created with IntelliJ IDEA [Create Test](https://www.jetbrains.com/help/idea/create-tests.html) feature, make sure to rename or move these tests. UnitTestBot will _overwrite_ them, if they have the same names as the generated ones.
 
 If your project is built with Maven or Gradle, you will be able to choose only the pre-defined **Test sources root** options from the drop-down list due to a strict project directory layout. If necessary, please [define custom **Test sources root** via Gradle or Maven](https://www.jetbrains.com/help/idea/testing.html#add-test-root) by modifying the build file. If you use IntelliJ IDEA native build system you can mark any directory as [Test Sources Root](https://www.jetbrains.com/help/idea/testing.html#add-test-root).
 
@@ -161,7 +161,10 @@ There are ways to configure the inner process of test generation. They are mostl
 
 Before configuring these settings, get to know the shortest UnitTestBot overview ever:
 
-_UnitTestBot has a [dynamic symbolic execution](https://en.wikipedia.org/wiki/Symbolic_execution) engine in its core, complemented with a smart [fuzzing](https://en.wikipedia.org/wiki/Fuzzing) technique. Fuzzer tries to "guess" values, which allow UnitTestBot to enter as much branches as possible. Dynamic symbolic engine in its turn tries to "deduce" the same. UnitTestBot starts its work with a little bit of fuzzing, quickly generating inputs to cover some branches. Then the dynamic symbolic execution engine systematically explores the program's execution paths. It simultaneously executes the program on both the [concrete and the symbolic values](https://www.youtube.com/watch?v=QrtGOrSrVPQ&t=1008s). These two ways of execution guide each other, trying to reach all the possible branches._
+_UnitTestBot has a [dynamic symbolic execution](https://en.wikipedia.org/wiki/Symbolic_execution) engine in its core,
+complemented with a smart [fuzzing](https://en.wikipedia.org/wiki/Fuzzing) technique. Fuzzer tries to "guess" values,
+which allow UnitTestBot to enter as many branches as possible. Dynamic symbolic engine in its turn tries to "deduce" 
+the same. UnitTestBot starts its work with a bit of fuzzing, quickly generating inputs to cover some branches. Then the dynamic symbolic execution engine systematically explores the program's execution paths. It simultaneously executes the program on both the [concrete and the symbolic values](https://www.youtube.com/watch?v=QrtGOrSrVPQ&t=1008s). These two ways of execution guide each other, trying to reach all the possible branches._
 
 ***
 
