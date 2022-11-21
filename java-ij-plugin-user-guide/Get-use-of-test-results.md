@@ -32,13 +32,13 @@ each divided into:
 
 Find the example below:
 
-![Screenshot of UnitTestBot output structure, showing test suites](https://user-images.githubusercontent.com/64418523/193044976-c83d990d-3211-4218-8c07-57d628ccf780.PNG)
+[[/images/get-use-of-test-results/structure.PNG|Clustered tests]]
 
 Dive into these suites to find test methods with detailed descriptions.
 
 ### Read test descriptions
 
-![test_description](https://user-images.githubusercontent.com/64418523/193581057-28d22cbf-d6c4-4c2e-b628-f0d84b991366.PNG)
+[[/images/get-use-of-test-results/test-descriptions.png|Test description]]
 
 Each test contains:
 
@@ -87,13 +87,11 @@ Provide a super short test method description inside:
 Usually looks like ```testMethodUnderTestName```. Sometimes it is accompanied by explanatory supplements: e.g., 
 ```ByFuzzer```, ```ReturnsOneWithCornerCase```, or others.
 
-#### Test method body
-
-You can jump to the method-under-test from here too.
-
 ### Run tests and view coverage
 
 There are multiple ways to [run tests](https://www.jetbrains.com/help/idea/performing-tests.html) and [view coverage](https://www.jetbrains.com/help/idea/code-coverage.html) in IntelliJ IDEA. All of them apply to UnitTestBot results — feel free to choose any.
+
+[[/images/get-use-of-test-results/coverage.PNG|Showing coverage]]
 
 If you are not satisfied with coverage, try to [Experiment with test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#experiment-with-test-generation-to-reach-higher-coverage).
 
@@ -115,6 +113,8 @@ _Note:_ if you enable **Parameterized tests** in the **Generate Tests with UnitT
 
 You can find SARIF reports in the ```resources``` directory near **Test sources root**.
 
+[[/images/get-use-of-test-results/sarif-location.PNG|Showing SARIF report location]]
+
 #### How to inspect errors with SARIF report visualizer
 
 If test generation reveals errors in your code, they are registered in the SARIF report. IntelliJ IDEA 
@@ -124,3 +124,5 @@ In **Problems**:
 
 * click each error and press the buttons with a yellow light bulb to **View generated test** or **Analyze stack trace**,
 * double-click the error to navigate to a corresponding fragment in your source code.
+
+[[/images/get-use-of-test-results/problems.PNG|Detected errors shown in the Problems tool window]]

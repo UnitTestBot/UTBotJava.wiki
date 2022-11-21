@@ -229,8 +229,7 @@ Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the behav
 * **Fail** — tests that produce Runtime exceptions should fail.
 * **Pass** — tests that produce Runtime exceptions should pass (by inserting throwable assertion).
 
-[[/images/fine-tune-test-gen/tests-with-exceptions.PNG|Configuring behavior for tests with 
-exceptions]]
+[[/images/fine-tune-test-gen/tests-with-exceptions.PNG|Configuring behavior for tests with exceptions]]
 
 ***
 
