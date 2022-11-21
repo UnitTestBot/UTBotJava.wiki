@@ -17,7 +17,7 @@
 
 # Contributor guides
 
-(redirect to `/docs` in main repo)
+(redirect to [/docs](https://github.com/UnitTestBot/UTBotJava/tree/main/docs) in [main repo](https://github.com/UnitTestBot/UTBotJava))
 
 ## General info
 
