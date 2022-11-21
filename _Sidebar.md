@@ -9,7 +9,7 @@
 * [Fine-tune test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation)
 * [Get use of test results](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results)
 
-## GitHub Actions
+## UnitTestBot Java action (for GitHub Actions)
 
 * [Static code analysis with UnitTestBot Java](https://github.com/UnitTestBot/UTBotJava/wiki/Static-code-analysis-with-UTBotJava-action)
 
