@@ -12,18 +12,16 @@ The same approach is applicable for [updating](https://github.com/UnitTestBot/UT
 
 ## Install from Marketplace in IntelliJ IDEA
 
-[[/images/install-or-update/install_from_marketplace_sec.png|Installing from Marketplace]]
-
 1. In your IntelliJ IDEA, go to **File** > **Settings** > **Plugins** and choose **Marketplace**.
 2. In the search field, type _UnitTestBot_ — you'll see the UnitTestBot plugin page.
 3. Press **Install** and wait until it changes to **Installed**, then click **OK**.
+
+[[/images/install-or-update/install_from_marketplace_sec.png|Installing from Marketplace]]
 
 To check if UnitTestBot is enabled, go to **File** > **Settings** > **Plugins** and choose **Installed**.
 
 
 ## Install from downloaded archive
-
-[[/images/install-or-update/install_from_disk_sec.PNG|Installing from disk]]
 
 1. To get the latest stable build of UnitTestBot, go to [GitHub](https://github.com/UnitTestBot/UTBotJava/releases), 
    scroll through the release notes and click **Assets**.<br>
@@ -34,24 +32,25 @@ The builds are also available at [JetBrains Marketplace](https://plugins.jetbrai
 4. Select the plugin archive file and click **OK**.
 5. On **Plugins**, click **OK** to apply the changes and restart your IDE if prompted.
 
+[[/images/install-or-update/install_from_disk_sec.PNG|Installing from disk]]
+
 To check if UnitTestBot is enabled, go to **File** > **Settings** > **Plugins** and choose **Installed**.
 
 
 ## How to update plugin
 
-[[/images/install-or-update/update_sec.PNG|Updating plugin]]
-
 * To _simply get the latest version_, you can update plugin in your IntelliJ IDEA.<br>
 Go to **File** > **Settings** > **Plugins**, choose **Installed** and update UnitTestBot if available.<br>
 _Note:_ the unused libraries will be removed automatically, there is no need to uninstall the previous version of the plugin.
 
-* To _choose the version_, you can manually download the archived build and install it as described in the [Install from 
-  downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive) section.<br>
+[[/images/install-or-update/update_sec.PNG|Updating plugin]]
+
+* To _choose the version_, you can manually download the archived build and install it as described in the [Install from downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive) section.<br>
 Note: before updating, please remove the previous version of the plugin. See [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-uninstall-plugin).
 
 
 ## How to uninstall plugin
 
-[[/images/install-or-update/uninstall_sec.PNG|Uninstalling plugin]]
-
 Go to **File** > **Settings** > **Plugins** and choose **Installed**. Find UnitTestBot plugin and choose the gear icon to the right of the plugin name. Click **Uninstall**, then click **Apply**. Restart if prompted.
+
+[[/images/install-or-update/uninstall_sec.PNG|Uninstalling plugin]]
