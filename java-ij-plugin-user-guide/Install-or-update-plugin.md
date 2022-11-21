@@ -46,7 +46,7 @@ _Note:_ the unused libraries will be removed automatically, there is no need to 
 [[/images/install-or-update/update_sec.PNG|Updating plugin]]
 
 * To _choose the version_, you can manually download the archived build and install it as described in the [Install from downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive) section.<br>
-Note: before updating, please remove the previous version of the plugin. See [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-uninstall-plugin).
+_Note:_ before updating, please remove the previous version of the plugin. See [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-uninstall-plugin).
 
 
 ## How to uninstall plugin
