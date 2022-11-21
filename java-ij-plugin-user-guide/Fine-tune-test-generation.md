@@ -190,11 +190,15 @@ Hanging test timeout is the limitation for the concrete execution process. Set t
 
 Go to **File** > **Settings** > **Tools** > **UnitTestBot** and set timeout in milliseconds — at 50 milliseconds intervals.
 
+[[/images/fine-tune-test-gen/hanging-test-timeout.PNG|Setting hanging test timeout]]
+
 ***
 
 ### Test generation timeout (seconds per class)
 
 In the **Generate Tests with UnitTestBot** window you can set the timeout for _both the fuzzing process and the symbolic engine_ to generate tests for a given class.
+
+[[/images/fine-tune-test-gen/test-generation-timeout.PNG|Setting test generation timeout]]
 
 ***
 
@@ -203,6 +207,8 @@ In the **Generate Tests with UnitTestBot** window you can set the timeout for _b
 UnitTestBot starts its work with **Fuzzing**, switching to **Symbolic execution** later.
 
 Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the proportion of time allocated for each of these two methods within **Test generation timeout** per class.
+
+[[/images/fine-tune-test-gen/fuzzing-symbolic.PNG|Allocating time for fuzzing and symbolic execution]]
 
 The closer the slider is to each method (**Fuzzing** or **Symbolic execution**) the more time you allocate for it.
 
@@ -223,11 +229,16 @@ Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the behav
 * **Fail** — tests that produce Runtime exceptions should fail.
 * **Pass** — tests that produce Runtime exceptions should pass (by inserting throwable assertion).
 
+[[/images/fine-tune-test-gen/tests-with-exceptions.PNG|Configuring behavior for tests with 
+exceptions]]
+
 ***
 
 ### Overflow detection
 
 Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the approach to overflows: whether UnitTestBot should **Ignore overflows** or **Treat overflows** as errors.
+
+[[/images/fine-tune-test-gen/overflow-detection.PNG|Configuring behavior for overflow detection]]
 
 ***
 
@@ -236,6 +247,8 @@ Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the appro
 Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to generate summaries if you want UnitTestBot to provide 
 you with detailed test descriptions — see how to [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) for more information. You can also 
 choose the [style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for them.
+
+[[/images/fine-tune-test-gen/enable-summaries.PNG|Enabling summaries]]
 
 _Note:_ currently, the feature is available only for generating tests in Java (not in Kotlin).
 
@@ -248,6 +261,8 @@ Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the style
 * **Structured via custom Javadoc tags** — UnitTestBot uses custom Javadoc tags to concisely describe test execution path.
 * **Plain text** — UnitTestBot briefly describes test execution path in plain text.
 
+[[/images/fine-tune-test-gen/custom-javadocs.PNG|Structuring test descriptions with custom Javadoc tags]]
+
 For more information and illustrations see [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions).
 
 _Note:_ currently, the feature works only for symbolic execution engine, so make sure you've allocated all the time to **Symbolic execution** in **Test generation method**.
@@ -257,3 +272,5 @@ _Note:_ currently, the feature works only for symbolic execution engine, so make
 ### Display detected errors on the Problems tool window
 
 Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to **Display detected errors on the Problems tool window** if you want your IntelliJ IDEA to automatically show you errors, registered in the [SARIF report](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports) during test generation.
+
+[[/images/fine-tune-test-gen/display-errors-sarif.PNG|Display detected errors in the Problems tool window]]
