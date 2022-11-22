@@ -4,7 +4,6 @@
       * [Javadoc comment](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#javadoc-comment)
       * [Testing framework annotations](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#testing-framework-annotations)
       * [Test method name](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#test-method-name)
-      * [Test method body](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#test-method-body)
 * [Run tests and view coverage](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#run-tests-and-view-coverage)
 * [Get SARIF reports](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#get-sarif-reports)
    * [What is SARIF?](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#what-is-sarif)
