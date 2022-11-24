@@ -5,11 +5,11 @@ It is the place we introduce the UnitTestBot info — for both users and contrib
 
 ## Check popular links
 
-* UnitTestBot [online demo](https://www.utbot.org/demo) (redirects to [utbot.org](https://www.utbot.org/))
+* UnitTestBot [online demo](https://www.utbot.org/demo/?language=Java) (redirects to [utbot.org](https://www.utbot.org/))
 
 * The quickest UnitTestBot [guide](https://github.com/UnitTestBot/UTBotJava#get-started) ever
 
-* UnitTestBot plugin for IntelliJ IDEA [in details](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome-to-UnitTestBot-plugin-user-guide!)
+* UnitTestBot plugin for IntelliJ IDEA [in details](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome)
 
 * Contributing [guide](https://github.com/UnitTestBot/UTBotJava/blob/main/CONTRIBUTING.md) and related [docs](https://github.com/UnitTestBot/UTBotJava/tree/main/docs)
 
