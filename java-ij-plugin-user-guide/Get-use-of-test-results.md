@@ -54,8 +54,8 @@ Briefly describes test execution path.
 
 Provide a super short test method description inside:
 
-* For JUnit 5: `@DisplayName("\<short description>")`
-* For TestNG: `@Test(description = "\<short description>")`<br>
+* For JUnit 5: `@DisplayName("<short description>")`
+* For TestNG: `@Test(description = "<short description>")`<br>
 (For JUnit 4 there are no descriptions right in the annotations.)
 
    _**Disabled (or sandboxed) tests**_
