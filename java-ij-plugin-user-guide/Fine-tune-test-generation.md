@@ -100,9 +100,9 @@ You can enable Parameterized tests in the **Generate Tests with UnitTestBot** wi
 
 [[/images/fine-tune-test-gen/parameterized.PNG|Enabling parameterization]]
 
-In UnitTestBot parameterized tests are available only for JUnit 5 and TestNG chosen as the testing framework. UnitTestBot does not support parameterization for JUnit 4.
+In UnitTestBot, parameterized tests are available only for JUnit 5 or TestNG chosen as the testing framework. UnitTestBot does not support parameterization for JUnit 4.
 
-If this setting is enabled, you cannot choose **Mocking strategy**. **Do not mock** will be set as default.
+UnitTestBot does not allow to use parameterization when mocking is enabled. Make sure **Mocking strategy** is set to **Do not mock**, otherwise parameterization option will be disabled.
 
 ***
 
