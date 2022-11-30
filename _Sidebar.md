@@ -25,6 +25,7 @@
 * [Developer guide](https://github.com/UnitTestBot/UTBotJava/blob/main/DEVNOTE.md)
 * [Naming and labeling conventions](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/Conventions.md)
 * [Interprocess debugging](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/InterProcessDebugging.md)⭐
+* [Interprocess logging](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/contributing/InterProcessLogging.md)⭐
 
 ## Continuous integration
 
