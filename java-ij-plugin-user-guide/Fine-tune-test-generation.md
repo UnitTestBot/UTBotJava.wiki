@@ -72,7 +72,7 @@ Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose to **Forc
 
 When enabled, it overrides all the other mocking settings.
 
-It will mock the methods inside the **Classes to be forcedly mocked** even if the Mockito is not installed.
+It mocks the methods inside the **Classes to be forcedly mocked** even if the Mockito is not installed.
 
 Keep this setting enabled until you are a contributor and want to experiment with UnitTestBot code.
 
