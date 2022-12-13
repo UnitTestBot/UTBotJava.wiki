@@ -106,7 +106,7 @@ For more information please refer to [SARIF Tutorials](https://github.com/micros
 
 #### How to get SARIF report in UnitTestBot
 
-By default, UnitTestBot creates SARIF reports for each test generation.
+By default, UnitTestBot creates a SARIF report for each test generation.
 
 _Note:_ if you enable **Parameterized tests** in the **Generate Tests with UnitTestBot** window, SARIF report is unavailable for now.
 
