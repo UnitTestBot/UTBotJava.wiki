@@ -71,7 +71,7 @@ Provide a super short test method description inside:
    * connecting to sockets,
    * invoking ```System.exit()```,
    * accessing system properties or JVM properties,
-   * using reflection.
+   * using _Reflection_.
 
    You can **add permissions** in ```~\.utbot\sandbox.policy```. Create this file manually.
 
