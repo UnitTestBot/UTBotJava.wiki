@@ -1,3 +1,7 @@
+
+
+
+
 <table>
   <tr>
     <th><code>JcRawExpr</code> implementation</th>
@@ -81,7 +85,7 @@
   </tr>
   <tr>
     <td><ul><li><code>JcRawComplexValue:</code></li></ul></td>
-    <td>RComplex value that has a sub-values.</td>
+    <td>Complex value that has a sub-values.</td>
   </tr>
   <tr>
     <td><ul style="list-style-type: none"><li><ul><li><code>JcRawFieldRef</code></li></ul></li></ul></td>
