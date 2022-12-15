@@ -1,7 +1,6 @@
 # Control flow graph API
 
-A control flow graph of the method is represented as a `JcGraph` object. To create a
-`JcGraph` of a method, you can invoke the `graph` function of a three-address instruction list:
+A control flow graph of the method is represented as a `JcGraph` object. To create method' `JcGraph`, you can invoke the `graph` function of a three-address instruction list:
 ```kotlin
 fun createGraph(classpath: JcClasspath, method: JcMethod): JcGraph {
     val instructionList = method.instructionList(classpath)
@@ -64,7 +63,7 @@ basic block just represents an interval of instructions with the following prope
 * `catchers(block: JcBasicBlock): Set<JcBasicBlock>` &mdash; Get all the basic blocks that may catch an
   exception thrown by `block`. Represents an exception control flow of a method.
 
-We also provide an API to visualize the `JcGraph` and `JcBlockGraph`:
+We also provide an API to visualize `JcGraph` and `JcBlockGraph`:
 * `JcGraph.view(dotCmd: String, viewerCmd: String, viewCatchConnections: Boolean = false)` &mdash;
   Generate an SVG file using DOT (`dotCmd` requires a path to a DOT executable) and view
   it using `viewerCmd` program (specify a browser executable). The `viewCatchConnections` flag
@@ -82,11 +81,11 @@ between instructions (as they are stored in `JcGraph`). In all other cases, `JcI
 One more thing worth noting is that `JcGraph` represents an immutable structure and provides no API for modifying it. That is made on purpose, because modifying CFG
 requires a user to be aware of all the connections inside a graph. The user should correctly manage
 these connections when changing the CFG. However, one can always create a new copy of
-a `JcGraph` with all the necessary modifications.
+`JcGraph` with all the necessary modifications.
 
 ## Examples
 
-An example of CFG modification is given in `StringConcatSimplifier` class: it creates a new
+You can find an example of CFG modification in the `StringConcatSimplifier` class: it creates new
 `JcGraph` in which all the `invokedynamic` string concatenation instructions are
 replaced with simple `String.concat` method call.
 
