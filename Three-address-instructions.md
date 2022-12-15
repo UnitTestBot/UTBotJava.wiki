@@ -17,7 +17,7 @@ by the object, they are not comparable using `equals`.
 Here is the list of `JcRawInst` implementations:
 
 * `JcAssignInst` &mdash; Assignment instruction. Left-hand side of the instruction can only be `JcRawValue`, 
-  right-hand side can be any expression (`JcRawExpression`).
+  right-hand side can be any expression (`JcRawExpr`).
 * `JcRawEnterMonitorInst`, `JcRawExitMonitorInst` &mdash; Monitor instructions. Correspond
   directly to their existing analogs. The `monitor` property can only be `JcRawSimpleValue`.
 * `JcRawCallInst` &mdash; Call instruction. Represents a method that does not save its return
