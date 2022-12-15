@@ -17,7 +17,7 @@ Terminology:
 
 # Recommendations
 
-1. Do not forget to close the resource: `JcClasspath`, `JacoDB`.
+1. Remember to close the resource: `JcClasspath`, `JacoDB`.
 2. Creating classpath is a heavy operation involving I/O. All the JAR files or folders passed to a classpath are checked. We check:
 * whether they have been processed already,
 * whether they have been changed since having been processed before,
