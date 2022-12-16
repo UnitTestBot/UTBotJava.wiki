@@ -1,5 +1,7 @@
 # Soot → JacoDB migration
 
+# The document will be moved to JacoDB repo. This version is only for review. To be deleted from here.
+
 Terminology:
 
 |                                                                                                                                              | Soot                       | JacoDB               |
