@@ -93,11 +93,11 @@ sequenceDiagram
     
     loop For all files
         ij ->> engine: Generate UtExecution models
-        loop For all UtExecution models: for method found by engine
+        loop For all UtExecution models: for the method found by engine
             engine ->> concrete: Run concretely            
         end
-        engine --> engine: Minimize all tests for method
-        engine --> engine: Summaries for method
+        engine --> engine: Minimize the number of tests for the method
+        engine --> engine: Generate summaries for the method
     end
     ij ->> engine: Render code
     engine ->> ij: File with tests
