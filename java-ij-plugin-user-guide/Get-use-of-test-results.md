@@ -16,12 +16,14 @@
 
 If generating summaries is [enabled](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#enable-summaries-generation) in UnitTestBot settings, you have the generated tests clustered into suites. Analyze these suites to see failing tests, explicitly thrown exceptions, and successful executions.
 
-These suites are marked as _Regions_ in test source code. To view all the suites at once and navigate between them, press **Alt+7** to open **Structure** tool window.
+These suites are marked as _Regions_ in the test source code. To view all the suites at once and navigate between 
+them, press **Alt+7** to open the **Structure** tool window.
 
 The typical suites are:
 
-* _Fuzzer_
 * _Symbolic execution engine_,
+* _Fuzzer_,
+* _Other_
 
 each divided into:
 
@@ -43,11 +45,17 @@ Each test contains:
 
 #### Javadoc comment
 
-Briefly describes test execution path.
+Briefly describes a test execution path.
 
 * See [Javadoc comment style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#javadoc-comment-style) for configuring the **Plain 
   text** or **Structured via custom Javadoc tags** view.
+
+[[/images/get-use-of-test-results/with-or-without-custom-javadoc.png|Plain text or structured with custom Javadoc tags]]
+
 * [Render Javadoc comments](https://www.jetbrains.com/help/idea/working-with-code-documentation.html#toggle-rendered-view) to get more clear and structured view.
+
+[[/images/get-use-of-test-results/rendered-or-not.png|Rendered or not]]
+
 * Jump to the method-under-test right from the comment.
 
 #### Testing framework annotations
@@ -66,7 +74,7 @@ Provide a super short test method description inside:
 
    Keep calm: it is a feature, not a bug. These tests were sandboxed, i.e. interrupted, because they tried to execute potentially unsafe code.
 
-   The most common forbidden actions are:
+   The most commonly forbidden actions are:
    * working with files (read, write, create, delete),
    * connecting to sockets,
    * invoking ```System.exit()```,
@@ -102,7 +110,7 @@ It is the _Static Analysis Results Interchange Format_ — a standard, JSON-base
 
 Every static analysis tool has its own output format, and these formats usually have little in common. SARIF provides a universal output format, which makes it possible to create common tooling, such as viewers, bug filers, metrics calculators, etc.
 
-For more information please refer to [SARIF Tutorials](https://github.com/microsoft/sarif-tutorials/blob/main/README.md).
+For more information, please refer to [SARIF Tutorials](https://github.com/microsoft/sarif-tutorials/blob/main/README.md).
 
 #### How to get SARIF report in UnitTestBot
 

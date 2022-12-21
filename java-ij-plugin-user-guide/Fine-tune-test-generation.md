@@ -251,6 +251,27 @@ choose the [style](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-
 
 _Note:_ currently, the feature is available only for generating tests in Java (not in Kotlin).
 
+#### Summary structure: advanced configuration
+
+See [Explore test suites](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#explore-test-suites)
+to find more information on why you might need to change this configuration.
+
+Each test description consists of:
+* Cluster comments (_Regions_)
+* Javadoc comments
+* Testing framework annotation (`@DisplayName`)
+* Test method name
+
+You can choose to display all or just a few of these test description elements. Nobody is expected to change these 
+settings manually, but in some rare cases you might need it. Go to `{userHome}/.utbot/settings.properties` and 
+uncomment the line to enable or disable the necessary setting:
+* `enableClusterCommentsGeneration`
+* `enableJavaDocGeneration`
+* `enableDisplayNameGeneration`
+* `enableTestNamesGeneration`
+
+Make sure to restart your IntelliJ IDEA and continue to generate tests as usual.
+
 ***
 
 ### Javadoc comment style
