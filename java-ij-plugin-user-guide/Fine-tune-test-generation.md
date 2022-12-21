@@ -257,7 +257,7 @@ See [Explore test suites](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-
 to find more information on why you might need to change this configuration.
 
 Each test description consists of:
-* Cluster comments (_Regions_)
+* Cluster comments (_regions_)
 * Javadoc comments
 * Testing framework annotation (`@DisplayName`)
 * Test method name

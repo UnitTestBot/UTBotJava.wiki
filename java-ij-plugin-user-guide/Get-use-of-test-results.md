@@ -16,7 +16,9 @@
 
 If generating summaries is [enabled](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation#enable-summaries-generation) in UnitTestBot settings, you have the generated tests clustered into suites. Analyze these suites to see failing tests, explicitly thrown exceptions, and successful executions.
 
-These suites are marked as _Regions_ in the test source code. To view all the suites at once and navigate between 
+These suites are marked as _regions_ in the test source code (see cluster comments in the [picture](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions) below). To view all 
+the suites at 
+once and navigate between 
 them, press **Alt+7** to open the **Structure** tool window.
 
 The typical suites are:
