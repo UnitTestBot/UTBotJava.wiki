@@ -39,7 +39,7 @@ Dive into these suites to find test methods with detailed descriptions.
 
 ### Read test descriptions
 
-[[/images/get-use-of-test-results/test-descriptions.png|Test description]]
+[[/images/get-use-of-test-results/test-descriptions-with-clusters.png|Test description]]
 
 Each test contains:
 
