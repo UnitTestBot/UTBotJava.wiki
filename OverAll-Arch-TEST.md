@@ -172,15 +172,10 @@ We provide Linux Docker images containing CLI. They are stored on [GitHub Packag
 
 Contest estimator runs UnitTestBot on the provided projects and returns the generation statistics such as instruction coverage.
 
-Contest estimator is placed in the [utbot-junit-contest][contest estimator 1] module and has two entry points:
-- [ContestEstimator.kt][contest estimator 2] is the main entry point. It runs UnitTestBot on the specified projects, calculates statistics for the target classes and projects, and outputs them to a console.
-- [StatisticsMonitoring.kt][contest estimator 3] is an additional entry point, which does the same as the previous one but can be configured from a file and dumps the resulting statistics to a file.
-  It is used to [monitor and chart][contest estimator 4] statistics nightly.
-
-[contest estimator 1]: ../utbot-junit-contest
-[contest estimator 2]: ../utbot-junit-contest/src/main/kotlin/org/utbot/contest/ContestEstimator.kt
-[contest estimator 3]: ../utbot-junit-contest/src/main/kotlin/org/utbot/monitoring/StatisticsMonitoring.kt
-[contest estimator 4]: NightStatisticsMonitoring.md
+Contest estimator is placed in the [utbot-junit-contest](https://github.com/UnitTestBot/UTBotJava/tree/main/utbot-junit-contest) module and has two entry points:
+- [ContestEstimator.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-junit-contest/src/main/kotlin/org/utbot/contest/ContestEstimator.kt) is the main entry point. It runs UnitTestBot on the specified projects, calculates statistics for the target classes and projects, and outputs them to a console.
+- [StatisticsMonitoring.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-junit-contest/src/main/kotlin/org/utbot/monitoring/StatisticsMonitoring.kt) is an additional entry point, which does the same as the previous one but can be configured from a file and dumps the resulting statistics to a file.
+  It is used to [monitor and chart](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/NightStatisticsMonitoring.md) statistics nightly.
 
 ## Components
 
@@ -228,9 +223,9 @@ Internally, `ConcreteExecutor` uses `Rd` for interprocess communication and `Kry
 
 Additionally, `Instrumented process` evaluates instruction coverage and mocks function invocations and creating instances via the user's Java bytecode instrumentation.
 
-The main concept is _instrumentation_. `Instrumentation` is a class that implements the [corresponding][instrumented process 2] interface. It transforms the user code and provides invoking user functions.
+The main concept is _instrumentation_. `Instrumentation` is a class that implements the [corresponding](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-instrumentation/src/main/kotlin/org/utbot/instrumentation/instrumentation/Instrumentation.kt) interface. It transforms the user code and provides invoking user functions.
 
-`Instrumented process` supports the following commands described in [InstrumentedProcessModel.kt][instrumented process 1]:
+`Instrumented process` supports the following commands described in [InstrumentedProcessModel.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-rd/src/main/rdgen/org/utbot/rd/models/InstrumentedProcessModel.kt):
 - `AddPaths` tells where the `Instrumented process` should search for the user classes.
 - `Warmup` forces loading and instrumenting user classes.
 - `SetInstrumentation` tells which instrumentation the `Instrumented process` should use.
@@ -241,11 +236,7 @@ The main concept is _instrumentation_. `Instrumentation` is a class that impleme
 
 These commands are delivered from the other processes by `Rd`.
 
-The main instrumentation of UnitTestBot is [UtExecutionInstrumentation][instrumented process 3].
-
-[instrumented process 1]: ../utbot-rd/src/main/rdgen/org/utbot/rd/models/InstrumentedProcessModel.kt
-[instrumented process 2]: ../utbot-instrumentation/src/main/kotlin/org/utbot/instrumentation/instrumentation/Instrumentation.kt
-[instrumented process 3]: ../utbot-framework/src/main/kotlin/org/utbot/framework/concrete/UtExecutionInstrumentation.kt
+The main instrumentation of UnitTestBot is [UtExecutionInstrumentation](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/framework/concrete/UtExecutionInstrumentation.kt).
 
 ### Code generator
 
