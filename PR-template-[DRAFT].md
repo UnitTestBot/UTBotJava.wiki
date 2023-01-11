@@ -1,10 +1,10 @@
 ## Labels (hint)
 
 Choose the obligatory labels:
-- "cat" (category): _bug fix_, _enhancement_, _refactoring_, etc.
+- "cat" (category): _bug-fix_, _enhancement_, _refactoring_, etc.
 - "comp" (component): _symbolic-engine_, _fuzzing_, _codegen_, etc.
 
-Feel free to add more labels to your PR.
+Feel free to apply more labels to your PR, e.g.: _lang-java_, _priority-minor_, _spec-performance_
 
 ## Title (hint)
 
@@ -60,5 +60,6 @@ Check off the item if the statement is true. Otherwise, go back to your PR and g
 1. [ ] I've set the proper **labels** for my PR.
 2. [ ] PR **title** and **description** are clear and intelligible.
 3. [ ] I've added enough **comments** to help people understand my code.
-4. [ ] The functionality I've repaired, changed or added is covered with **automated** or **manual** **tests**.
+4. [ ] The functionality I've repaired, changed or added is covered with **automated tests**. Manual tests have been added 
+5. [ ] For user-facing functionality, **manual tests**. 
 5. [ ] The **documentation** for the functionality I've been working on is up-to-date.
