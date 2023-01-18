@@ -46,7 +46,7 @@ If this is your case, share the detailed _manual scenarios_ that help to verify 
 
 ## Self-check list
 
-Check off the item if the statement is true.
+Check off the item if the statement is true:
 
 1. [ ] I've set the proper **labels** for my PR.
 2. [ ] PR **title** and **description** are clear and intelligible.
