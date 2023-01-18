@@ -41,7 +41,7 @@ _The proposed changes_
 
 ### Automated tests
 
-Please specify the _automated tests_ for your code changes: you should either mention the existing tests or add the new ones. If you don't do that, the reviewer can and highly likely **_will reject_** the PR. It is the contributor's responsibility to provide such tests or to reason why they are missing.
+Please specify the _automated tests_ for your code changes: you should either mention the existing tests or add the new ones.
 
 E.g.:
 
@@ -55,10 +55,11 @@ If this is your case, share the detailed _manual scenarios_ that help to verify 
 
 ## Self-check list
 
-Check off the item if the statement is true. Otherwise, go back to your PR and get the work done.
+Check off the item if the statement is true.
 
 1. [ ] I've set the proper **labels** for my PR.
 2. [ ] PR **title** and **description** are clear and intelligible.
 3. [ ] I've added enough **comments** to help people understand my code.
-4. [ ] The functionality I've repaired, changed or added is covered with **automated tests**. Manual tests have been provided optionally.
-5. [ ] The **documentation** for the functionality I've been working on is up-to-date.
+4. [ ] The functionality I've repaired, changed or added is covered with **automated tests**.
+5. [ ] Manual tests have been provided optionally.
+6. [ ] The **documentation** for the functionality I've been working on is up-to-date.
