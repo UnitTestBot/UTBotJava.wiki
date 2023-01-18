@@ -52,5 +52,5 @@ Check off the item if the statement is true.
 2. [ ] PR **title** and **description** are clear and intelligible.
 3. [ ] I've added enough **comments** to help people understand my code.
 4. [ ] The functionality I've repaired, changed or added is covered with **automated tests**.
-5. [ ] Manual tests have been provided optionally.
+5. [ ] **Manual tests** have been provided optionally.
 6. [ ] The **documentation** for the functionality I've been working on is up-to-date.
