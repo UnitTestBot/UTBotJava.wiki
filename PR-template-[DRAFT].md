@@ -10,7 +10,7 @@ Feel free to apply more labels to your PR, e.g.: _lang-java_, _priority-minor_, 
 
 Describe what you've changed or added in terms of functionality. 
 
-E.g.:
+For example:
 
 > Add summaries for the nested classes
 
@@ -34,7 +34,7 @@ Check that the title contains
 
 Please specify the _automated tests_ for your code changes: you should either mention the existing tests or add the new ones.
 
-E.g.:
+For example:
 
 > The proposed changes are verified with tests:
 > `utbot-fuzzing/src/test/kotlin/org/utbot/fuzzing/FuzzerSmokeTest.kt`
