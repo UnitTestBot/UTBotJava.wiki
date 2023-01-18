@@ -1,7 +1,7 @@
 ## Labels (hint)
 
 Choose the obligatory labels:
-- "cat" (category): _bug-fix_, _enhancement_, _refactoring_, etc.
+- "ctg" (category): _bug-fix_, _enhancement_, _refactoring_, etc.
 - "comp" (component): _symbolic-engine_, _fuzzing_, _codegen_, etc.
 
 Feel free to apply more labels to your PR, e.g.: _lang-java_, _priority-minor_, _spec-performance_
@@ -27,15 +27,6 @@ Check that the title contains
 
 - Mention the related issue (_**"Fixes #..."**_) or describe why you've made the changes.
 - Add useful info for your reviewer or another contributor.
-
-## Type of change
-
-Choose one, both or nothing:
-
-_The proposed changes_
-
-- [ ] _add the new functionality_
-- [ ] _break the existing functionality_
 
 ## How to test
 
