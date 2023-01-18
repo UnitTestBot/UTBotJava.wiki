@@ -36,8 +36,8 @@ Please specify the _automated tests_ for your code changes: you should either me
 
 E.g.:
 
-> To verify the proposed changes, the tests were generated for the following example:
-> `utbot-sample/src/main/java/org/utbot/examples/algorithms/BinarySearch.java`
+> The proposed changes are verified with tests:
+> `utbot-fuzzing/src/test/kotlin/org/utbot/fuzzing/FuzzerSmokeTest.kt`
 
 ### Manual tests
 
