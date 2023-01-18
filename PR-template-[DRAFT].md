@@ -36,7 +36,7 @@ Please specify the _automated tests_ for your code changes: you should either me
 
 E.g.:
 
-> To verify the proposed changes, the following tests were run:
+> To verify the proposed changes, the tests were generated for the following example:
 > `utbot-sample/src/main/java/org/utbot/examples/algorithms/BinarySearch.java`
 
 ### Manual tests
