@@ -9,7 +9,7 @@ It is the place we introduce the UnitTestBot info — for both users and contrib
 
 * The quickest UnitTestBot [guide](https://github.com/UnitTestBot/UTBotJava#get-started) ever
 
-* UnitTestBot plugin for IntelliJ IDEA [in details](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome)
+* UnitTestBot plugin for IntelliJ IDEA [in detail](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome)
 
 * Contributing [guide](https://github.com/UnitTestBot/UTBotJava/blob/main/CONTRIBUTING.md) and related [docs](https://github.com/UnitTestBot/UTBotJava/tree/main/docs)
 
