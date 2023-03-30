@@ -1,4 +1,4 @@
-UnitTestBot works with Windows, Linux, and macOS. In most cases you should not worry about the compatibility with your operational system.
+UnitTestBot works with Windows, Linux, and macOS. Usually, you should not worry about the compatibility with your operational system.
 
 ### To generate tests with UnitTestBot:
 

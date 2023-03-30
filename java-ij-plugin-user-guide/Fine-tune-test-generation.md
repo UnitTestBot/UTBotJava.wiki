@@ -285,8 +285,6 @@ Go to **File** > **Settings** > **Tools** > **UnitTestBot** and choose the style
 
 For more information and illustrations see [Read test descriptions](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results#read-test-descriptions).
 
-_Note:_ currently, the feature works only for symbolic execution engine, so make sure you've allocated all the time to **Symbolic execution** in **Test generation method**.
-
 ***
 
 ### Display detected errors on the Problems tool window

@@ -4,15 +4,15 @@ about plugin features, available in IntelliJ IDEA.
 
 **What's in the guide:**
 
+* [Check system requirements](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements)
+   * [To generate tests with UnitTestBot](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements#to-generate-tests-with-unittestbot)
+   * [To contribute to UnitTestBot project](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements#to-contribute-to-unittestbot-project)
+
 * [Install or update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin)
    * [Install from Marketplace in IntelliJ IDEA](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-marketplace-in-intellij-idea)
    * [Install from downloaded archive](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#install-from-downloaded-archive)
    * [How to update plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-update-plugin)
    * [How to uninstall plugin](https://github.com/UnitTestBot/UTBotJava/wiki/Install-or-update-plugin#how-to-update-plugin)
-
-* [Check system requirements](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements)
-   * [To generate tests with UnitTestBot](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements#to-generate-tests-with-unittestbot)
-   * [To contribute to UnitTestBot project](https://github.com/UnitTestBot/UTBotJava/wiki/Check-system-requirements#to-contribute-to-unittestbot-project)
 
 * [Generate tests with default configuration](https://github.com/UnitTestBot/UTBotJava/wiki/Generate-tests-with-default-configuration)
 

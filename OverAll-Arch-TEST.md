@@ -21,7 +21,7 @@ flowchart TB
         UtBotJavaApi[[UtBotJavaApi]]
         GenerateTestsAndSarifReport[[GenerateTestsAndSarifReport]]       
     end
-    IntellijPlugin--RD-->EngineMain
+    IntellijPlugin--Rd-->EngineMain
     MavenPlugin-->GenerateTestsAndSarifReport
     ExternalJavaClient-->UtBotJavaApi
 
@@ -55,10 +55,10 @@ flowchart TB
     GenerateTestsAndSarifReport-->SarifReport
 
     UTSettings((UTSettings))
-    UTSettings<--RD/local-->Components    
+    UTSettings<--Rd/local-->Components    
     UTSettings<---->Clients
     TestCaseGenerator--warmup-->ConcreteExecutor
-    ConcreteExecutor--RD-->InstrumentedProcess
+    ConcreteExecutor--Rd-->InstrumentedProcess
 
 ```
 
@@ -69,35 +69,35 @@ An interaction diagram for UnitTesBot components is presented below. See how it 
 sequenceDiagram
     autonumber
     actor user as User
-    participant ij as Intellij plugin
+    participant ij as IDE process
     participant engine as Engine process
     participant concrete as Instrumented process
     
-    user ->> ij: Invoke "Generate tests with UTBot"
+    user ->> ij: Invoke "Generate Tests with UnitTestBot"
     ij ->> ij: Calculate methods, framework to show
     ij ->> user: Show UI
 
-    break user clicked "Cancel"
+    break User clicked "Cancel"
         user -->> user: Exit
     end
-    user ->> ij: Click "Generate tests"
-    ij ->> ij: Calculate what jar need to be installed
+    user ->> ij: Click "Generate Tests"
+    ij ->> ij: Calculate what JAR needs to be installed
         
-    opt Some jars need to be installed  
-            ij ->> ij: Install jars
+    opt Some JARs need to be installed  
+            ij ->> ij: Install JARs
     end
 
     ij ->> engine: Start process
     activate engine
-    ij ->> engine: Setup ut context
+    ij ->> engine: Setup up context
     
     loop For all files
-        ij ->> engine: Generate UtExecutions
-        loop for all UtExecutions for method found by engine
+        ij ->> engine: Generate UtExecution models
+        loop For all UtExecution models: for the method found by engine
             engine ->> concrete: Run concretely            
         end
-        engine --> engine: Minimize all tests for method
-        engine --> engine: Summaries for method
+        engine --> engine: Minimize the number of tests for the method
+        engine --> engine: Generate summaries for the method
     end
     ij ->> engine: Render code
     engine ->> ij: File with tests
@@ -105,11 +105,11 @@ sequenceDiagram
 
 ```
 
-# Clients
+## Clients
 
 ### IntelliJ IDEA plugin
 
-The plugin provides:
+The plugin provides
 * a UI for the IntelliJ-based IDEs to use UnitTestBot directly from source code,
 * the linkage between IntelliJ Platform API and UnitTestBot API,
 * support for the most popular programming languages and frameworks for end users (the plugin and its optional dependencies are described in [plugin.xml](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/resources/META-INF/plugin.xml) and nearby, in the [`META-INF`](https://github.com/UnitTestBot/UTBotJava/tree/main/utbot-intellij/src/main/resources/META-INF) folder.
@@ -123,7 +123,7 @@ As for the UI, there are two entry points:
 
 The main plugin-specific features are:
 * A common action for generating tests right from the editor or a project tree — with a generation scope from a single method up to the whole source root. See [GenerateTestAction](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/kotlin/org/utbot/intellij/plugin/ui/actions/GenerateTestsAction.kt) — the same for all supported languages.
-* Auto-installation of the user-chosen testing framework as a project library dependency (JUnit 4, JUnit 5, and TestNG are supported). See [UtIdeaProjectModelModifier](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/kotlin/org/utbot/intellij/plugin/util/UtIdeaProjectModelModifier.kt) and the Maven-specific version [UtMavenProjectModelModifier](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/kotlin/org/utbot/intellij/plugin/util/UtMavenProjectModelModifier.kt).
+* Auto-installation of the user-chosen testing framework as a project library dependency (JUnit 4, JUnit 5, and TestNG are supported). See [UtIdeaProjectModelModifier](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/kotlin/org/utbot/intellij/plugin/util/UtIdeaProjectModelModifier.kt) and the Maven-specific version: [UtMavenProjectModelModifier](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/kotlin/org/utbot/intellij/plugin/util/UtMavenProjectModelModifier.kt).
 * Suggesting the location for a test source root and auto-generating the `utbot_tests` folder there, providing users with a sandbox in their codespace.
 * Optimizing generated code with IDE-provided intentions (experimental). See [IntentionHelper](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-intellij/src/main/kotlin/org/utbot/intellij/plugin/generator/IntentionHelper.kt) for details.
 * An option for distributing generation time between symbolic execution and fuzzing explicitly.
@@ -172,17 +172,12 @@ We provide Linux Docker images containing CLI. They are stored on [GitHub Packag
 
 Contest estimator runs UnitTestBot on the provided projects and returns the generation statistics such as instruction coverage.
 
-Contest estimator is placed in the [utbot-junit-contest][contest estimator 1] module and has two entry points:
-- [ContestEstimator.kt][contest estimator 2] is the main entry point. It runs UnitTestBot on the specified projects, calculates statistics for the target classes and projects, and outputs them to a console.
-- [StatisticsMonitoring.kt][contest estimator 3] is an additional entry point, which does the same as the previous one but can be configured from a file and dumps the resulting statistics to a file.
-  It is used to [monitor and chart][contest estimator 4] statistics nightly.
+Contest estimator is placed in the [utbot-junit-contest](https://github.com/UnitTestBot/UTBotJava/tree/main/utbot-junit-contest) module and has two entry points:
+- [ContestEstimator.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-junit-contest/src/main/kotlin/org/utbot/contest/ContestEstimator.kt) is the main entry point. It runs UnitTestBot on the specified projects, calculates statistics for the target classes and projects, and outputs them to a console.
+- [StatisticsMonitoring.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-junit-contest/src/main/kotlin/org/utbot/monitoring/StatisticsMonitoring.kt) is an additional entry point, which does the same as the previous one but can be configured from a file and dumps the resulting statistics to a file.
+  It is used to [monitor and chart](https://github.com/UnitTestBot/UTBotJava/blob/main/docs/NightStatisticsMonitoring.md) statistics nightly.
 
-[contest estimator 1]: ../utbot-junit-contest
-[contest estimator 2]: ../utbot-junit-contest/src/main/kotlin/org/utbot/contest/ContestEstimator.kt
-[contest estimator 3]: ../utbot-junit-contest/src/main/kotlin/org/utbot/monitoring/StatisticsMonitoring.kt
-[contest estimator 4]: NightStatisticsMonitoring.md
-
-# Components
+## Components
 
 ### Symbolic engine
 
@@ -192,7 +187,7 @@ The technique is rather complex, so the engine consists of several subcomponents
 
 * [UtBotSymbolicEngine.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/UtBotSymbolicEngine.kt) contains a `UtBotSymbolicEngine` class — it manages interaction between different parts of the system and controls the analysis flow. This class is an entry point for symbolic execution in UnitTestBot. Using `UtBotSymbolicEngine` API, the users or UnitTestBot components can start, suspend or stop the analysis. `UtBotSymbolicEngine` provides a connection between the components by taking execution states from [PathSelector](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/selectors/PathSelector.kt) and pushing them either into [Traverser](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/Traverser.kt) or in [ConcreteExecutor](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-instrumentation/src/main/kotlin/org/utbot/instrumentation/ConcreteExecutor.kt), depending on their status and settings.
 In a few words, the pipeline looks like this: the engine takes a state from [PathSelector](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/selectors/PathSelector.kt), pushes it into [Traverser](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/Traverser.kt), and then gets an updated state from it. If this state is not terminal, `UtBotSymbolicEngine` pushes it to the queue in the path selector. If this state is terminal, it either calls `ConcreteExecutor` to get a concrete result state or yields a symbolic result into the resulting flow.
-* [PathSelector](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/selectors/PathSelector.kt) is a class making a decision on which instruction of the program should be processed next. It is located in `PathSelector.kt`, but the whole [selectors](https://github.com/UnitTestBot/UTBotJava/tree/main/utbot-framework/src/main/kotlin/org/utbot/engine/selectors) package is related to it. `PathSelector` has a pretty simple interface: it can put a state in the queue, and it can return a state from that queue.
+* [PathSelector](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/selectors/PathSelector.kt) is a class making a decision on which instruction of the program should be processed next. It is located in `PathSelector.kt`, but the whole [selectors](https://github.com/UnitTestBot/UTBotJava/tree/main/utbot-framework/src/main/kotlin/org/utbot/engine/selectors) package is related to it. `PathSelector` has a pretty simple interface: it can put a state in the queue or return a state from that queue.
 * [Traverser](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/engine/Traverser.kt) processes a given state. It contains information about CFG, a hierarchy of classes in the program, a symbolic type system, and mocking information. `Traverser` is the most important class in the symbolic engine module. It knows how to process instructions in CFG, how to update the dependent symbolic memory, and which constraints should be added to go through a certain path. Having processed an instruction from the given state, `Traverser` creates a new one, with updated memory and path constraints.
 
 There are other important classes in the symbolic engine subsystem. Here are some of them:
@@ -204,9 +199,9 @@ You can find all the engine-related classes in the [engine](https://github.com/U
 
 ### Concrete executor
 
-`ConcreteExecutor` is the input point for the _instrumented process_, which is used by UnitTestBot symbolic engine and fuzzer. This class provides a smooth and concise interaction between the _instrumented process_ and a user, whereas the _instrumented process_ executes a given function with the supplied arguments.
+`ConcreteExecutor` is the input point for the _instrumented process_ used by UnitTestBot symbolic engine and fuzzer. This class provides a smooth and concise interaction between the _instrumented process_ and a user, whereas the _instrumented process_ executes a given function with the supplied arguments.
 
-`ConcreteExecutor` is parameterized with `Instrumentation` and its return type via the generic arguments. `Instrumentation` is an interface, so inheritors have to implement the logic of a specific method invocation in an isolated environment as well as the `transform` function, which is used for instrumenting classes. For our purposes, we use `UtExecutionInstrumentation`.
+`ConcreteExecutor` is parameterized with `Instrumentation` and its return type via the generic arguments. `Instrumentation` is an interface, so inheritors have to implement the logic of a specific method invocation in an isolated environment as well as the `transform` function used for instrumenting classes. For our purposes, we use `UtExecutionInstrumentation`.
 
 The main `ConcreteExecutor` function is
 ```kotlin 
@@ -216,7 +211,7 @@ suspend fun executeAsync(
     parameters: Any?
 ): TResult
 ```
-It serializes the arguments and some parameters (such as statics, etc.), sends it to the _instrumented process_ and retrieves the result.
+It serializes the arguments and some parameters (e.g., static), sends it to the _instrumented process_ and retrieves the result.
 
 Internally, `ConcreteExecutor` uses `Rd` for interprocess communication and `Kryo` for objects serialization. You don't need to provide a marshaller, as `Kryo` serializes the objects (sometimes it fails).
 
@@ -224,13 +219,13 @@ Internally, `ConcreteExecutor` uses `Rd` for interprocess communication and `Kry
 
 ### Instrumented process
 
-`Instrumented process` is the process that concretely runs the user functions with the specified arguments and returns the result of execution.
+`Instrumented process` concretely runs the user functions with the specified arguments and returns the result of execution.
 
 Additionally, `Instrumented process` evaluates instruction coverage and mocks function invocations and creating instances via the user's Java bytecode instrumentation.
 
-The main concept is _instrumentation_. `Instrumentation` is a class that implements the [corresponding][instrumented process 2] interface. It transforms the user code and provides invoking user functions.
+The main concept is _instrumentation_. `Instrumentation` is a class that implements the [corresponding](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-instrumentation/src/main/kotlin/org/utbot/instrumentation/instrumentation/Instrumentation.kt) interface. It transforms the user code and provides invoking user functions.
 
-`Instrumented process` supports the following commands described in [InstrumentedProcessModel.kt][instrumented process 1]:
+`Instrumented process` supports the following commands described in [InstrumentedProcessModel.kt](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-rd/src/main/rdgen/org/utbot/rd/models/InstrumentedProcessModel.kt):
 - `AddPaths` tells where the `Instrumented process` should search for the user classes.
 - `Warmup` forces loading and instrumenting user classes.
 - `SetInstrumentation` tells which instrumentation the `Instrumented process` should use.
@@ -241,11 +236,7 @@ The main concept is _instrumentation_. `Instrumentation` is a class that impleme
 
 These commands are delivered from the other processes by `Rd`.
 
-The main instrumentation of UnitTestBot is [UtExecutionInstrumentation][instrumented process 3].
-
-[instrumented process 1]: ../utbot-rd/src/main/rdgen/org/utbot/rd/models/InstrumentedProcessModel.kt
-[instrumented process 2]: ../utbot-instrumentation/src/main/kotlin/org/utbot/instrumentation/instrumentation/Instrumentation.kt
-[instrumented process 3]: ../utbot-framework/src/main/kotlin/org/utbot/framework/concrete/UtExecutionInstrumentation.kt
+The main instrumentation of UnitTestBot is [UtExecutionInstrumentation](https://github.com/UnitTestBot/UTBotJava/blob/main/utbot-framework/src/main/kotlin/org/utbot/framework/concrete/UtExecutionInstrumentation.kt).
 
 ### Code generator
 
@@ -298,7 +289,7 @@ To minimize the number of executions in a group, we use a simple greedy algorith
 
 The whole minimization procedure is located in the [org.utbopt.framework.minimization](utbot-framework/src/main/kotlin/org/utbot/framework/minimization) package inside the [utbot-framework](../utbot-framework) module.
 
-### Summarization
+### Summarization module
 
 Summarization is the process of generating detailed test descriptions consisting of:
 - test method names
@@ -344,7 +335,7 @@ UnitTestBot creates a report containing the following information:
   - `Main.example(Main.java:3)`
   - `MainTest.testExampleThrowsAEWithCornerCase(MainTest.java:39)`
 
-# Cross-cutting subsystems
+## Cross-cutting subsystems
 
 ### Rd
 
