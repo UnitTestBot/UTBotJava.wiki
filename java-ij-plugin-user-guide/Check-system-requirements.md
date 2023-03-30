@@ -10,7 +10,7 @@ You have to **install**
 
 - IntelliJ IDEA (for compatibility, see [UnitTestBot on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/19445-unittestbot/versions));
 
-- JDK 17;
+- JDK 17 (or you can use JBR17);
 
 - Kotlin 1.7.0 or later.
 
