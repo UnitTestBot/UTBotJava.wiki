@@ -7,22 +7,22 @@
 * [Welcome + detailed TOC](Welcome)
 * [Check system requirements](Check-system-requirements)
 * [Install or update plugin](Install-or-update-plugin)
-* [Generate tests with default configuration](https://github.com/UnitTestBot/UTBotJava/wiki/Generate-tests-with-default-configuration)
-* [Fine-tune test generation](https://github.com/UnitTestBot/UTBotJava/wiki/Fine-tune-test-generation)
-* [Get use of test results](https://github.com/UnitTestBot/UTBotJava/wiki/Get-use-of-test-results)
+* [Generate tests with default configuration](Generate-tests-with-default-configuration)
+* [Fine-tune test generation](Fine-tune-test-generation)
+* [Get use of test results](Get-use-of-test-results)
 
 ### Testing Spring-based code ⭐NEW⭐
 
-* [General notes]()
-* [Standard unit tests]()
-* [Spring-guided unit tests]()
-* [Integration tests]()
+* [General notes](Generating-for-Spring#general-notes)
+* [Standard unit tests](Generating-for-Spring#standard-unit-tests)
+* [Spring-guided unit tests](Generating-for-Spring#spring-guided-unit-tests)
+* [Integration tests](Generating-for-Spring#integration-tests)
 
-### [Troubleshooting]()
+### [Troubleshooting](Troubleshooting)
 
 ## [Command-line interface]()
 
-## [GitHub Action](https://github.com/UnitTestBot/UTBotJava/wiki/Static-code-analysis-with-UTBotJava-action)
+## [GitHub Action](Static-code-analysis-with-UTBotJava-action)
 
 # Contributor guides
 

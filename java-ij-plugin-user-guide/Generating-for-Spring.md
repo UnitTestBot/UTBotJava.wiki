@@ -6,10 +6,10 @@ UnitTestBot Java can now generate tests for Spring-based code. It defines if you
 and provides you with necessary options right in the dialog window of the standard UnitTestBot Java plugin.
 
 You may choose from the three approaches to generating Spring tests:
-* [standard unit tests]() that mock the Spring-related code;
-* [Spring-guided unit tests]() that get use of Spring context but still check the behavior of the application unit in 
+* [standard unit tests](#standard-unit-tests) that mock the Spring-related code;
+* [Spring-guided unit tests](#spring-guided-unit-tests) that get use of Spring context but still check the behavior of the application unit in 
   isolation;
-* and [integration tests]() that validate interactions between components.
+* and [integration tests](#integration-tests) that validate interactions between components.
 
 For each class under test, select an appropriate type of test generation.
 In the sections below, you can find recommendations on how to choose the generation type.
@@ -54,7 +54,7 @@ This approach is most useful in these cases:
 
 [[/images/spring/spring-standard-unit-tests-generate.PNG|Generating standard unit tests for Spring code]]
 
-For setting the rest of the options, refer to [Testing pure Java code]().
+For setting the rest of the options, refer to [Fine-tune test generation](Fine-tune-test-generation).
 
 5. Press **Generate Tests** or **Generate and Run**.
 
@@ -116,7 +116,7 @@ technique (not symbolic execution) to mutate the initial state of the object und
 > **WARNING**</br>
 > We strictly recommend creating a separate testing configuration: _**never generate tests using the development or 
 > production configuration**_.</br>
-> </br>
+> 
 > **NOTES**
 > * Integration test generation may take longer than generating unit tests.
 > * If the method under test contains calls to microservices, you need to start that microservice manually.
