@@ -2,7 +2,7 @@
 
 ## [IntelliJ IDEA plugin]()
 
-### [Testing pure Java code](Welcome)
+### [Testing pure Java code](Testing-pure-Java-code)
 
 * [Check system requirements](Check-system-requirements)
 * [Install or update plugin](Install-or-update-plugin)
@@ -10,12 +10,12 @@
 * [Fine-tune test generation](Fine-tune-test-generation)
 * [Get use of test results](Get-use-of-test-results)
 
-### [Testing Spring-based code](Generating-for-Spring) ⭐NEW⭐
+### [Testing Spring-based code](Testing-Spring-code) ⭐NEW⭐
 
-* [General notes](Generating-for-Spring#general-notes)
-* [Standard unit tests](Generating-for-Spring#standard-unit-tests)
-* [Spring-guided unit tests](Generating-for-Spring#spring-guided-unit-tests)
-* [Integration tests](Generating-for-Spring#integration-tests)
+* [General notes](Testing-Spring-code#general-notes)
+* [Standard unit tests](Testing-Spring-code#standard-unit-tests)
+* [Spring-guided unit tests](Testing-Spring-code#spring-guided-unit-tests)
+* [Integration tests](Testing-Spring-code#integration-tests)
 
 ### [Troubleshooting](Troubleshooting)
 
