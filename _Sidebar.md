@@ -12,10 +12,10 @@
 
 ### [Testing Spring-based code](Testing-Spring-code) ⭐NEW⭐
 
-* [General notes](Testing-Spring-code#general-notes)
-* [Standard unit tests](Testing-Spring-code#standard-unit-tests)
-* [Spring-guided unit tests](Testing-Spring-code#spring-guided-unit-tests)
-* [Integration tests](Testing-Spring-code#integration-tests)
+* [General notes](Testing-Spring-based-code#general-notes)
+* [Standard unit tests](Testing-Spring-based-code#standard-unit-tests)
+* [Spring-guided unit tests](Testing-Spring-based-code#spring-guided-unit-tests)
+* [Integration tests](Testing-Spring-based-code#integration-tests)
 
 ### [Troubleshooting](Troubleshooting)
 
