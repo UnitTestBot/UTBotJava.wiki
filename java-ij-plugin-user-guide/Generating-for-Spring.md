@@ -104,7 +104,7 @@ This approach is most useful in these cases:
 
 [[/images/spring/spring-guided-unit-tests-choose-test-type.PNG|Choosing test type for Spring-guided unit tests]]
  
-6. For setting the rest of the options, refer to [Testing pure Java code]().
+6. For setting the rest of the options, refer to [Fine-tune test generation](Fine-tune-test-generation).
 
 7. Press **Generate Tests** or **Generate and Run**.
 
@@ -113,7 +113,8 @@ This approach is most useful in these cases:
 For integration testing, UnitTestBot Java invokes real component interactions and mocks nothing. It uses a fuzzing 
 technique (not symbolic execution) to mutate the initial state of the object under test.
 
-> **WARNING**</br>
+> **WARNING*
+> 
 > We strictly recommend creating a separate testing configuration: _**never generate tests using the development or 
 > production configuration**_.</br>
 > 
@@ -134,7 +135,8 @@ technique (not symbolic execution) to mutate the initial state of the object und
 
 [[/images/spring/integration-tests-choose-profile.PNG|Choosing test type for Spring-guided unit tests]]
 
-6. For setting the rest of the options, refer to [Testing pure Java code]().
+6. For setting the rest of the options, refer to [Fine-tune test generation](Fine-tune-test-generation).
+
 7. Press **Generate Tests** or **Generate and Run**.
 
 ### What is a `contextLoads` test
