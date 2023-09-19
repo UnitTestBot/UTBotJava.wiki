@@ -1,21 +1,19 @@
 # Welcome to UnitTestBot Wiki!
 
-It is the place we introduce the UnitTestBot info — for both users and contributors.<br>Have a look at the sidebar and find what you need.
+UnitTestBot Java is a tool for generating unit tests, which are ready-to-use, meaningful, and human-readable.
 
+Find UnitTestBot for your workflow:
+* IntelliJ IDEA plugin
+* command-line interface
+* GitHub Action
 
-## Check popular links
+Supported languages:
+* Java
+* Kotlin
+* Python
+* JavaScript
+* Go
 
-* UnitTestBot [online demo](https://www.utbot.org/demo/?language=Java) (redirects to [utbot.org](https://www.utbot.org/))
+⭐NEW⭐ Unit and integration tests for Spring-based code ⭐NEW⭐
 
-* The quickest UnitTestBot [guide](https://github.com/UnitTestBot/UTBotJava#get-started) ever
-
-* UnitTestBot plugin for IntelliJ IDEA [in detail](https://github.com/UnitTestBot/UTBotJava/wiki/Welcome)
-
-* Contributing [guide](https://github.com/UnitTestBot/UTBotJava/blob/main/CONTRIBUTING.md) and related [docs](https://github.com/UnitTestBot/UTBotJava/tree/main/docs)
-
-* New [releases](https://github.com/UnitTestBot/UTBotJava/releases)
-
-
-## Keep track of doc updates
-
-Find the latest docs with the ⭐ symbol in the sidebar.
+Learn [how to generate and understand Spring tests]().
