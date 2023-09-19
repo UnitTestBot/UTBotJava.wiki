@@ -144,6 +144,8 @@ technique (not symbolic execution) to mutate the initial state of the object und
 ### What is a `contextLoads` test
 
 For the _Microservice_ layer, UnitTestBot Java creates a `contextLoads` test: it checks if the Spring application 
-context has started normally. Failing test means that the application is not properly configured, so the other test 
+context has started normally.
+
+Failing test means that the application is not properly configured, so the other test 
 failures are not related to regression in the tested code. If loading context fails, the test contains a commented 
 exception type, a message, and a stack trace to help a developer investigate the problem.
