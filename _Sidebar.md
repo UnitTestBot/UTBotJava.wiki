@@ -1,6 +1,6 @@
 # User guides
 
-## [IntelliJ IDEA plugin]()
+## IntelliJ IDEA plugin
 
 ### [Testing pure Java code](Testing-pure-Java-code)
 

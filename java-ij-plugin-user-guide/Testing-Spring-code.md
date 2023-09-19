@@ -1,9 +1,11 @@
 # Testing Spring-based code
 
+UnitTestBot Java can now generate tests for Spring-based code.
+
 ## General notes
 
-UnitTestBot Java can now generate tests for Spring-based code. It defines if your code is based on the Spring framework 
-and provides you with necessary options right in the dialog window of the standard UnitTestBot Java plugin.
+UnitTestBot Java defines if your code is based on the Spring framework and provides you with necessary options right 
+in the dialog window of the standard UnitTestBot Java plugin.
 
 You may choose from the three approaches to generating Spring tests:
 * [standard unit tests](#standard-unit-tests) that mock the Spring-related code;
@@ -113,7 +115,7 @@ This approach is most useful in these cases:
 For integration testing, UnitTestBot Java invokes real component interactions and mocks nothing. It uses a fuzzing 
 technique (not symbolic execution) to mutate the initial state of the object under test.
 
-> **WARNING*
+> **WARNING**
 > 
 > We strictly recommend creating a separate testing configuration: _**never generate tests using the development or 
 > production configuration**_.</br>
