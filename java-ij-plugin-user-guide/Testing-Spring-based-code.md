@@ -132,7 +132,7 @@ technique (not symbolic execution) to mutate the initial state of the object und
 3. Alternatively, in the Editor, place the caret at the required class or method.<br>
    Press **Alt+Shift+U** or right-click and choose **Generate** > **Tests with UnitTestBot**.
 4. In the **Generate Tests with UnitTestBot** window, for **Spring configuration**, choose the required one.
-5. For **Tests type**, choose **Unit tests**.
+5. For **Tests type**, choose **Integration tests**.
 6. For **Active profile(s)**, enter the profile name:
 
 [[/images/spring/integration-tests-choose-profile.PNG|Choosing test type for Spring-guided unit tests]]
