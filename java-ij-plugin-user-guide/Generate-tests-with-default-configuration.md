@@ -1,4 +1,4 @@
-With UnitTestBot you can generate tests
+With UnitTestBot, you can generate tests
 
 * for a package,
 * for a single class or a set of classes,
