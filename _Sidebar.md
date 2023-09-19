@@ -10,7 +10,7 @@
 * [Fine-tune test generation](Fine-tune-test-generation)
 * [Get use of test results](Get-use-of-test-results)
 
-### [Testing Spring-based code](Testing-Spring-based-code) ⭐NEW⭐
+### [Testing Spring-based code](Testing-Spring-based-code)
 
 * [General notes](Testing-Spring-based-code#general-notes)
 * [Standard unit tests](Testing-Spring-based-code#standard-unit-tests)

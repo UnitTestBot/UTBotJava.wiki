@@ -16,7 +16,7 @@ You may choose from the three approaches to generating Spring tests:
 For each class under test, select an appropriate type of test generation.
 In the sections below, you can find recommendations on how to choose the generation type.
 
-> **NOTE**</br>
+> **NOTE**<br>
 > UnitTestBot Java with Spring support uses symbolic execution to generate unit tests (both standard and 
 > Spring-guided ones), so it may be **not so efficient** for:
 > * multithreading programs,
@@ -118,7 +118,7 @@ technique (not symbolic execution) to mutate the initial state of the object und
 > **WARNING**
 > 
 > We strictly recommend creating a separate testing configuration: _**never generate tests using the development or 
-> production configuration**_.</br>
+> production configuration**_.<br>
 > 
 > **NOTES**
 > * Integration test generation may take longer than generating unit tests.
@@ -141,7 +141,7 @@ technique (not symbolic execution) to mutate the initial state of the object und
 
 7. Press **Generate Tests** or **Generate and Run**.
 
-### What is a `contextLoads` test
+### What is a `contextLoads` test?
 
 For the _Microservice_ layer, UnitTestBot Java creates a `contextLoads` test: it checks if the Spring application 
 context has started normally.
