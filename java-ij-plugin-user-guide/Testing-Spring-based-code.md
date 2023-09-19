@@ -8,15 +8,16 @@ UnitTestBot Java defines if your code is based on the Spring framework and provi
 in the dialog window of the standard UnitTestBot Java plugin.
 
 You may choose from the three approaches to generating Spring tests:
-* [standard unit tests](#standard-unit-tests) that mock the Spring-related code;
-* [Spring-guided unit tests](#spring-guided-unit-tests) that get use of Spring context but still check the behavior of the application unit in 
-  isolation;
+* [standard unit tests](#standard-unit-tests) that mock the Spring-related code,
+* [Spring-guided unit tests](#spring-guided-unit-tests) that get use of Spring context but still check the behavior 
+  of the application unit in isolation,
 * and [integration tests](#integration-tests) that validate interactions between components.
 
 For each class under test, select an appropriate type of test generation.
 In the sections below, you can find recommendations on how to choose the generation type.
 
 > **NOTE**<br>
+> 
 > UnitTestBot Java with Spring support uses symbolic execution to generate unit tests (both standard and 
 > Spring-guided ones), so it may be **not so efficient** for:
 > * multithreading programs,

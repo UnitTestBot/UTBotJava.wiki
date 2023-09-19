@@ -4,7 +4,7 @@ UnitTestBot Java is a tool for generating unit tests, which are ready-to-use, me
 
 Supported languages:
 * Java
-  <br>NEW: [Unit and integration tests for Spring-based code](Testing-Spring-based-code)
+  <br>NEW: [unit and integration tests for Spring-based code](Testing-Spring-based-code)
 * Kotlin
 * Python
 * JavaScript
