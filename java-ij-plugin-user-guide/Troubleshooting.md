@@ -1,49 +1,37 @@
-[//]: # (Troubleshooting test run configuration with Java 17)
+# Troubleshooting
 
-[//]: # ()
-[//]: # ()
-[//]: # (**Description**)
+Here is the list of known but unsolved UnitTestBot Java problems with workarounds:
+<!-- TOC -->
+* [Successful symbolic executions fail due to failing utility methods in JDK 17](#successful-symbolic-executions-fail-due-to-failing-utility-methods-in-jdk-17)
+* [UnitTestBot Java tries to mock unexported packages and creates uncompilable tests](#unittestbot-java-tries-to-mock-unexported-packages-and-creates-uncompilable-tests)
+<!-- TOC -->
 
-[//]: # ()
-[//]: # (Add Troubleshooting section in User guide on how to run tests with Java 17 using reflection.)
+## Successful symbolic executions fail due to failing utility methods in JDK 17
 
-[//]: # (In order to support user with bug)
+**Problem details:**<br>
 
-[//]: # (- #2026)
+The symbolic execution engine in UnitTestBot Java may generate tests that should pass, but they fail.
+The reason is that sometimes UnitTestBot Java cannot build an _Object assemble model_ without using _Reflection_. 
+_Reflection_ methods using `setAccessible` are forbidden in JDK 17 or later, so the `UtUtils` methods using 
+`setAccessible` do not work, and successful executions fail (see an example in the [issue](https://github.com/UnitTestBot/UTBotJava/issues/2026)).
 
-[//]: # ()
-[//]: # (Please consider the best place for Troubleshooting section.)
+**Solution:**
 
-[//]: # ()
-[//]: # (**Expected behavior**)
+Add the following keys to the test run configuration:<br>
+`--add-opens java.base/java.lang=ALL-UNNAMED`<br>
+`--add-opens java.base/java.lang.reflect=ALL-UNNAMED`
 
-[//]: # ()
-[//]: # (UnitTestBot sometimes cannot combine Object assemble model without using reflection.)
+## UnitTestBot Java tries to mock unexported packages and creates uncompilable tests
 
-[//]: # (Sometimes a private field needs to be set or got.)
+**Problem details:**<br>
 
-[//]: # (Reflection methods using setAccessible is forbidden in Java 17+.)
+Using JDK 17, UnitTestBot Java tries to create `mockStatic(sun.net.util.IPAddressUtil.class)` for the code working 
+with network. `IPAddressUtill` is not exported from JDK module, so the resulting tests are not compilable. See an 
+example in the [issue](https://github.com/UnitTestBot/UTBotJava/issues/2070).
 
-[//]: # (User can add keys to the JVm in order to run the tests.)
+**Solution:**
 
-[//]: # (Otherwise UtUtils methods can fail.)
+Add the following key to the test run configuration:<br>
+`--add-exports java.base/sun.net.util=ALL-UNNAMED`
 
-[//]: # ()
-[//]: # (**Environment**)
 
-[//]: # ()
-[//]: # (IntelliJ IDEA Ultimate 2023.3.*)
-
-[//]: # ()
-[//]: # (**Potential alternatives**)
-
-[//]: # ()
-[//]: # (Possibility to add needed keys automatically can be very complex.)
-
-[//]: # (One can see the list of keys needed to run tests for UnitTestBot: [build.gradle.kts]&#40;build.gradle.kts&#41;)
-
-[//]: # ()
-[//]: # (**Context**)
-
-[//]: # ()
-[//]: # (UnitTestBot plugin will be working on Java 17 starting from Release 2023.3)
