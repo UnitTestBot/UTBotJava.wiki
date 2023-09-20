@@ -2,11 +2,11 @@
 
 Here is the list of known but unsolved UnitTestBot Java problems with workarounds:
 <!-- TOC -->
-* [Successful symbolic executions fail due to failing utility methods in JDK 17](#successful-symbolic-executions-fail-due-to-failing-utility-methods-in-jdk-17)
-* [UnitTestBot Java tries to mock unexported packages and creates uncompilable tests](#unittestbot-java-tries-to-mock-unexported-packages-and-creates-uncompilable-tests)
+* [JDK 17: successful symbolic executions fail due to failing utility methods](#jdk-17-successful-symbolic-executions-fail-due-to-failing-utility-methods)
+* [JDK 17: UnitTestBot Java tries to mock unexported packages and creates uncompilable tests](#jdk-17-unittestbot-java-tries-to-mock-unexported-packages-and-creates-uncompilable-tests)
 <!-- TOC -->
 
-## Successful symbolic executions fail due to failing utility methods in JDK 17
+## JDK 17: successful symbolic executions fail due to failing utility methods
 
 **Problem details:**<br>
 
@@ -21,7 +21,7 @@ Add the following keys to the test run configuration:<br>
 `--add-opens java.base/java.lang=ALL-UNNAMED`<br>
 `--add-opens java.base/java.lang.reflect=ALL-UNNAMED`
 
-## UnitTestBot Java tries to mock unexported packages and creates uncompilable tests
+## JDK 17: UnitTestBot Java tries to mock unexported packages and creates uncompilable tests
 
 **Problem details:**<br>
 
