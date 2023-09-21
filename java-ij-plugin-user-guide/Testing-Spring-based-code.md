@@ -118,8 +118,9 @@ technique (not symbolic execution) to mutate the initial state of the object und
 
 > **WARNING**
 > 
-> We strictly recommend creating a separate testing configuration: _**never generate tests using the development or 
-> production configuration**_.<br>
+> We strictly recommend creating a separate testing configuration. 
+> If you choose to generate integration tests, you will run your application with real component interactions. Method 
+> calls will be executed with random inputs. By doing this, you may publish or corrupt user data, or inflict the other kind of harm.
 > 
 > **NOTES**
 > * Integration test generation may take longer than generating unit tests.
