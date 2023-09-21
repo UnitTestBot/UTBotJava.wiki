@@ -12,8 +12,8 @@ Here is the list of known but unsolved UnitTestBot Java problems with workaround
 **Problem details:**
 
 When using JDK 17, you may get this kind of exception for generating tests:<br>
-> `java.lang.reflect.InaccessibleObjectException: Unable to make private native java.lang.reflect.Field[] java.lang. 
-> Class.getDeclaredFields0(boolean) accessible: module java.base does not "opens java.lang" to unnamed module @5afa04c`
+> `java.lang.reflect.InaccessibleObjectException: Unable to make private native java.lang.reflect.Field[] java.lang.`<br>
+> `Class.getDeclaredFields0(boolean) accessible: module java.base does not "opens java.lang" to unnamed module @5afa04c`
 
 The symbolic execution engine in UnitTestBot Java may generate tests that should pass, but they fail.
 The reason is that sometimes UnitTestBot Java cannot build an _Object_ without using _Reflection_. 
@@ -37,12 +37,11 @@ Add the keys to the test run configuration:
 
 **Problem details:**
 
-When using JDK 17, you may get uncompilable tests, and IntelliJ IDEA may show this:<br>
-> Package `sun.net.util` is declared in module `java.base`, which does not export it to the unnamed module
+When using JDK 17, you may get uncompilable tests, and IntelliJ IDEA may show something like this:<br>
+> Package `sun.net.util` is declared in module `java.base`, which does not export it to the unnamed module<br>
 > Add `--add-exports java.base/sun.net.util=ALL-UNNAMED` to module compiler options
 
-Using JDK 17, UnitTestBot Java tries to create `mockStatic(sun.net.util.IPAddressUtil.class)` for the code working 
-with network. `IPAddressUtill` is not exported from JDK module, so the resulting tests are not compilable.
+Using JDK 17, UnitTestBot Java may try to mock unexported packages and create uncompilable tests.
 
 See an example in the [issue](https://github.com/UnitTestBot/UTBotJava/issues/2070).
 
