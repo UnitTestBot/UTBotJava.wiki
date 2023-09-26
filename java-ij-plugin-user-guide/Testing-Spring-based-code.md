@@ -4,23 +4,25 @@ UnitTestBot Java can now generate tests for Spring-based code.
 
 ## General notes
 
-UnitTestBot Java defines if your code is based on the Spring framework and provides you with necessary options right 
+UnitTestBot Java detects if your code is based on the Spring framework and provides you with necessary options right 
 in the dialog window of the standard UnitTestBot Java plugin.
 
-You may choose from the three approaches to generating Spring tests:
+You may choose from the three approaches to Spring test generation:
 * [standard unit tests](#standard-unit-tests) that mock the Spring-related code,
-* [Spring-guided unit tests](#spring-guided-unit-tests) that get use of Spring context but still check the behavior 
-  of the application unit in isolation,
-* and [integration tests](#integration-tests) that validate interactions between components.
+* [Spring-guided unit tests](#spring-guided-unit-tests) that use information about the Spring application context but 
+  still check the behavior of the application unit in isolation,
+* and [integration tests](#integration-tests) that validate interactions between Spring components.
 
-For each class under test, select an appropriate type of test generation.
+Hereinafter, by _components_ we mean Spring components.
+
+For classes under test, select an appropriate type of test generation.
 In the sections below, you can find recommendations on how to choose the generation type.
 
 > **NOTE**<br>
 > 
 > UnitTestBot Java with Spring support uses symbolic execution to generate unit tests (both standard and 
 > Spring-guided ones), so it may be **not so efficient** for:
-> * multithreading programs,
+> * multithreaded programs,
 > * functions with calls to external libraries,
 > * processing large collections.
 
@@ -34,15 +36,13 @@ Testing frameworks supported:
 
 ## Standard unit tests
 
-Standard unit tests are the tests for isolated components. UnitTestBot Java mocks all the Spring environmental 
-dependencies using Mockito.
-
+In UnitTestBot Java, standard unit tests mock all the Spring environmental dependencies using Mockito.
 This test generation type does not process the Spring context of the original application.
 
 ### Use cases
 
 This approach is most useful in these cases:
-* if the component has meaningful logic,
+* if the unit under test performs operations with data rather than calls the external Spring components,
 * for testing the _Service_ or _DAO_ layer of a Spring application,
 * if you need the fastest and the easiest (“one-click”) way of generating tests.
 
@@ -63,14 +63,14 @@ For setting the rest of the options, refer to [Fine-tune test generation](Fine-t
 
 ## Spring-guided unit tests
 
-To let unit tests _get use of injected dependencies_, UnitTestBot Java:
+To let unit tests _get use of injected dependencies_, UnitTestBot Java
 * starts executing a Spring application based on a user configuration,
 * gets information about the bean implementations from bean definitions (already constructed but not initialized yet),
 * destroys these definitions and shuts down the application context gracefully.
 
-Dependencies in Spring applications are often injected via interfaces, each having one implementation per context, so 
-UnitTestBot Java uses it to generate the test. If an interface has more than one implementation, UnitTestBot Java 
-mocks this dependency.
+Dependencies in Spring applications are often injected via interfaces, each having one implementation per context. 
+UnitTestBot Java uses information about the particular implementation to generate the context-relevant test. If an 
+interface has more than one implementation, UnitTestBot Java mocks this dependency.
 
 To guide this type of test generation, select a configuration:
 
@@ -85,7 +85,7 @@ To guide this type of test generation, select a configuration:
 
 This approach is most useful in these cases:
 * when you need to reduce the number of mocks in generated tests,
-* when you need to use real object types instead of interfaces.
+* when you want to test a particular component implementation—not an interface.
 
 > **NOTES**
 > * It may provide not the maximum line coverage as it is aimed at covering the lines relevant to the chosen 
@@ -103,7 +103,7 @@ This approach is most useful in these cases:
 
 [[/images/spring/spring-guided-unit-tests-choose-config.PNG|Choosing configuration for Spring-guided unit tests]]
 
-5. For **Tests type**, choose **Unit tests**. 
+5. For **Test type**, choose **Unit tests**. 
 
 [[/images/spring/spring-guided-unit-tests-choose-test-type.PNG|Choosing test type for Spring-guided unit tests]]
  
@@ -113,13 +113,15 @@ This approach is most useful in these cases:
 
 ## Integration tests
 
-For integration testing, UnitTestBot Java invokes real component interactions and mocks nothing. It uses a fuzzing 
-technique (not symbolic execution) to mutate the initial state of the object under test.
+For integration testing, UnitTestBot Java does not approximate application's behavior—it executes real application 
+code. It uses a fuzzing technique (not symbolic execution) to mutate the initial autowired state of the component 
+under test.
 
 > **WARNING**
 > 
 > We strictly recommend creating a separate testing configuration or profile. 
-> If you choose to generate integration tests, you will run your application with real component interactions. Method 
+> If you choose to generate integration tests, you will run your application with real Spring component interactions. 
+> Method 
 > calls will be executed with random inputs. By doing this, you may publish or corrupt user data, or inflict other harm.
 > 
 > **NOTES**
@@ -134,7 +136,7 @@ technique (not symbolic execution) to mutate the initial state of the object und
 3. Alternatively, in the Editor, place the caret at the required class or method.<br>
    Press **Alt+Shift+U** or right-click and choose **Generate** > **Tests with UnitTestBot**.
 4. In the **Generate Tests with UnitTestBot** window, for **Spring configuration**, choose the required one.
-5. For **Tests type**, choose **Integration tests**.
+5. For **Test type**, choose **Integration tests**.
 6. For **Active profile(s)**, enter the profile name:
 
 [[/images/spring/integration-tests-choose-profile.PNG|Choosing test type for Spring-guided unit tests]]
