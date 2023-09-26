@@ -65,21 +65,21 @@ For setting the rest of the options, refer to [Fine-tune test generation](Fine-t
 
 To let unit tests _get use of injected dependencies_, UnitTestBot Java:
 * starts executing a Spring application based on a user configuration,
-* gets information about the bean types from bean definitions (already constructed but not initialized yet),
-* destroys these definitions and crashes the application context gracefully.
+* gets information about the bean implementations from bean definitions (already constructed but not initialized yet),
+* destroys these definitions and shuts down the application context gracefully.
 
-Dependencies in Spring applications are often injected via interfaces, each having only one implementation, so 
+Dependencies in Spring applications are often injected via interfaces, each having one implementation per context, so 
 UnitTestBot Java uses it to generate the test. If an interface has more than one implementation, UnitTestBot Java 
 mocks this dependency.
 
 To guide this type of test generation, select a configuration:
 
-| Configuration approaches                     | Support            |
-|----------------------------------------------|--------------------|
-| _.xml_ file                                  | :heavy_check_mark: |
-| Java annotation                              | :heavy_check_mark: |
-| automated configuration for Spring Boot code | :heavy_check_mark: |
-|                                              |                    |
+| Configuration approaches                                   | Support            |
+|------------------------------------------------------------|--------------------|
+| _.xml_ file                                                | :heavy_check_mark: |
+| Java annotation                                            | :heavy_check_mark: |
+| annotation-based configuration for Spring Boot application | :heavy_check_mark: |
+|                                                            |                    |
 
 ### Use cases
 
@@ -118,9 +118,9 @@ technique (not symbolic execution) to mutate the initial state of the object und
 
 > **WARNING**
 > 
-> We strictly recommend creating a separate testing configuration. 
+> We strictly recommend creating a separate testing configuration or profile. 
 > If you choose to generate integration tests, you will run your application with real component interactions. Method 
-> calls will be executed with random inputs. By doing this, you may publish or corrupt user data, or inflict the other kind of harm.
+> calls will be executed with random inputs. By doing this, you may publish or corrupt user data, or inflict other harm.
 > 
 > **NOTES**
 > * Integration test generation may take longer than generating unit tests.
