@@ -4,7 +4,7 @@ UnitTestBot Java can now generate tests for Spring-based code.
 
 ## General notes
 
-UnitTestBot Java detects if your code is based on the Spring framework and provides you with necessary options right 
+UnitTestBot Java detects if your code is based on the Spring framework and provides you with necessary options right
 in the dialog window of the standard UnitTestBot Java plugin.
 
 You may choose from the three approaches to Spring test generation:

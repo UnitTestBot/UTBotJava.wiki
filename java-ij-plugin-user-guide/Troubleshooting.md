@@ -24,14 +24,26 @@ See an example in the [issue](https://github.com/UnitTestBot/UTBotJava/issues/20
 
 **Solution:**
 
-Add the keys to the test run configuration:
+The solution is to open the necessary packages by editing test run configuration. The same test may require more than 
+one package to open. Please open the packages suggested in the exception messages one by one.
+
+Editing test run configuration depends on the build system you use to run tests.
+
+**For Maven or IntelliJ**, add the keys to the test run configuration:
 1. Choose **Edit Configurations**.
 2. In **Run/Debug Configurations**, choose the required test run configuration.
 3. Choose to **Modify options** and **Add VM options**.
 4. For **VM options**, add the following keys:<br>
 `--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED`
 
-[[/images/troubleshooting/tr-edit-run-config.PNG|Adding keys to test run configuration]]
+**For Gradle**, add the following VM options to the test task in the `build.gradle` file:
+```
+    jvmArgs += ["--add-opens", "java.base/java.lang=ALL-UNNAMED", 
+                "--add-opens", "java.base/java.lang.reflect=ALL-UNNAMED"]
+```
+For example:
+
+[[/images/troubleshooting/tr-edit-run-config-gradle.PNG|Editing test run configuration for Gradle]]
 
 ## `Package is declared in module, which does not export it to the unnamed module`: uncompilable tests
 
