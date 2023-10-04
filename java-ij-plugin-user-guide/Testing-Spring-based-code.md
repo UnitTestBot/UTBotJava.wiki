@@ -81,7 +81,6 @@ To guide this type of test generation, select a configuration:
 | _.xml_ file                                                | :heavy_check_mark: |
 | Java annotation                                            | :heavy_check_mark: |
 | annotation-based configuration for Spring Boot application | :heavy_check_mark: |
-|                                                            |                    |
 
 ### Use cases
 
