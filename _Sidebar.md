@@ -14,7 +14,7 @@
 
 * [General notes](Testing-Spring-based-code#general-notes)
 * [Standard unit tests](Testing-Spring-based-code#standard-unit-tests)
-* [Spring-guided unit tests](Testing-Spring-based-code#spring-guided-unit-tests)
+* [Spring-specific unit tests](Testing-Spring-based-code#spring-specific-unit-tests)
 * [Integration tests](Testing-Spring-based-code#integration-tests)
 
 ### [Troubleshooting](Troubleshooting)

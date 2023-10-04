@@ -9,7 +9,8 @@ in the dialog window of the standard UnitTestBot Java plugin.
 
 You may choose from the three approaches to Spring test generation:
 * [standard unit tests](#standard-unit-tests) that mock the Spring-related code,
-* [Spring-guided unit tests](#spring-guided-unit-tests) that use information about the Spring application context but 
+* [Spring-specific unit tests](#spring-specific-unit-tests) that use information about the Spring application context 
+  but 
   still check the behavior of the application unit in isolation,
 * and [integration tests](#integration-tests) that validate interactions between Spring components.
 
@@ -21,18 +22,18 @@ In the sections below, you can find recommendations on how to choose the generat
 > **NOTE**<br>
 > 
 > UnitTestBot Java with Spring support uses symbolic execution to generate unit tests (both standard and 
-> Spring-guided ones), so it may be **not so efficient** for:
+> Spring-specific ones), so it may be **not so efficient** for:
 > * multithreaded programs,
 > * functions with calls to external libraries,
 > * processing large collections.
 
 Testing frameworks supported:
 
-| Testing framework | Support            |
-|-------------------|--------------------|
-| JUnit4            | :heavy_check_mark: |
-| JUnit5            | :heavy_check_mark: |
-| TestNG            | :x:                |
+| Testing framework | Generating standard and Spring-specific unit tests | Generating integration tests |
+|-------------------|----------------------------------------------------|------------------------------|
+| JUnit4            | :heavy_check_mark:                                 | :heavy_check_mark:           |
+| JUnit5            | :heavy_check_mark:                                 | :heavy_check_mark:           |
+| TestNG            | :heavy_check_mark:                                 | :x:                          |
 
 ## Standard unit tests
 
@@ -43,6 +44,7 @@ This test generation type does not process the Spring context of the original ap
 
 This approach is most useful in these cases:
 * if the unit under test performs operations with data rather than calls the external Spring components,
+* if the unit under test has no Spring specifics while being a part of a Spring project,
 * for testing the _Service_ or _DAO_ layer of a Spring application,
 * if you need the fastest and the easiest (“one-click”) way of generating tests.
 
@@ -61,7 +63,7 @@ For setting the rest of the options, refer to [Fine-tune test generation](Fine-t
 
 5. Press **Generate Tests** or **Generate and Run**.
 
-## Spring-guided unit tests
+## Spring-specific unit tests
 
 To let unit tests _get use of injected dependencies_, UnitTestBot Java
 * starts executing a Spring application based on a user configuration,
@@ -101,11 +103,11 @@ This approach is most useful in these cases:
    Press **Alt+Shift+U** or right-click and choose **Generate** > **Tests with UnitTestBot**.
 4. In the **Generate Tests with UnitTestBot** window, for **Spring configuration**, choose the required one.
 
-[[/images/spring/spring-guided-unit-tests-choose-config.PNG|Choosing configuration for Spring-guided unit tests]]
+[[/images/spring/spring-guided-unit-tests-choose-config.PNG|Choosing configuration for Spring-specific unit tests]]
 
 5. For **Test type**, choose **Unit tests**. 
 
-[[/images/spring/spring-guided-unit-tests-choose-test-type.PNG|Choosing test type for Spring-guided unit tests]]
+[[/images/spring/spring-guided-unit-tests-choose-test-type.PNG|Choosing test type for Spring-soecific unit tests]]
  
 6. For setting the rest of the options, refer to [Fine-tune test generation](Fine-tune-test-generation).
 
@@ -117,16 +119,20 @@ For integration testing, UnitTestBot Java does not approximate application's beh
 code. It uses a fuzzing technique (not symbolic execution) to mutate the initial autowired state of the component 
 under test.
 
-> **WARNING**
+> :warning: **WARNING**
 > 
 > We strictly recommend creating a separate testing configuration or profile. 
 > If you choose to generate integration tests, you will run your application with real Spring component interactions. 
-> Method 
-> calls will be executed with random inputs. By doing this, you may publish or corrupt user data, or inflict other harm.
+> Method calls will be executed with random inputs. By doing this, you may publish or corrupt user data, or inflict other harm.
 > 
 > **NOTES**
 > * Integration test generation may take longer than generating unit tests.
 > * If the method under test contains calls to microservices, you need to start that microservice manually.
+
+### Use cases
+
+* Integration tests are the most appropriate way to test controllers.
+* Integration tests are relevant for testing services and microservices.
 
 ### How to generate
 
@@ -139,7 +145,7 @@ under test.
 5. For **Test type**, choose **Integration tests**.
 6. For **Active profile(s)**, enter the profile name:
 
-[[/images/spring/integration-tests-choose-profile.PNG|Choosing test type for Spring-guided unit tests]]
+[[/images/spring/integration-tests-choose-profile.PNG|Choosing test type for Spring-specific unit tests]]
 
 6. For setting the rest of the options, refer to [Fine-tune test generation](Fine-tune-test-generation).
 
