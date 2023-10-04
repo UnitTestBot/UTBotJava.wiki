@@ -9,11 +9,11 @@ Here is the list of known but unsolved UnitTestBot Java problems with workaround
 
 ## `InaccessibleObjectException`: successful symbolic executions fail due to failing utility methods
 
-**Problem details:**
+### Problem details:
 
 When using JDK 17, you may get this kind of exception for generating tests:<br>
-> `java.lang.reflect.InaccessibleObjectException: Unable to make private native java.lang.reflect.Field[] java.lang.`<br>
-> `Class.getDeclaredFields0(boolean) accessible: module java.base does not "opens java.lang" to unnamed module @5afa04c`
+> `java.lang.reflect.InaccessibleObjectException: Unable to make private native java.lang.reflect.Field[]`<br>
+> `java.lang.Class.getDeclaredFields0(boolean) accessible: module java.base does not "opens java.lang" to unnamed module @5afa04c`
 
 The symbolic execution engine in UnitTestBot Java may generate tests that should pass, but they fail.
 The reason is that sometimes UnitTestBot Java cannot build an _Object_ without using _Reflection_. 
@@ -22,19 +22,24 @@ _Reflection_ methods using `setAccessible` are forbidden in JDK 17 or later, so 
 
 See an example in the [issue](https://github.com/UnitTestBot/UTBotJava/issues/2026).
 
-**Solution:**
+### Solution:
 
 The solution is to open the necessary packages by editing test run configuration. The same test may require more than 
 one package to open. Please open the packages suggested in the exception messages one by one.
 
 Editing test run configuration depends on the build system you use to run tests.
 
-**For Maven or IntelliJ**, add the keys to the test run configuration:
+**For Maven or IntelliJ**, add the keys to the test run configuration—see the most common example:
 1. Choose **Edit Configurations**.
 2. In **Run/Debug Configurations**, choose the required test run configuration.
 3. Choose to **Modify options** and **Add VM options**.
 4. For **VM options**, add the following keys:<br>
 `--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED`
+
+For example:
+
+[[/images/troubleshooting/tr-edit-run-config-maven.PNG|Editing test run configuration for Maven]]
+
 
 **For Gradle**, add the following VM options to the test task in the `build.gradle` file:
 ```
