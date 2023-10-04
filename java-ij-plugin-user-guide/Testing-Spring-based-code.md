@@ -118,7 +118,7 @@ For integration testing, UnitTestBot Java does not approximate application's beh
 code. It uses a fuzzing technique (not symbolic execution) to mutate the initial autowired state of the component 
 under test.
 
-> :warning: **WARNING**
+> [!WARNING]
 > 
 > We strictly recommend creating a separate testing configuration or profile. 
 > If you choose to generate integration tests, you will run your application with real Spring component interactions. 
