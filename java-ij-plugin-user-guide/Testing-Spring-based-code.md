@@ -9,9 +9,7 @@ in the dialog window of the standard UnitTestBot Java plugin.
 
 You may choose from the three approaches to Spring test generation:
 * [standard unit tests](#standard-unit-tests) that mock the Spring-related code,
-* [Spring-specific unit tests](#spring-specific-unit-tests) that use information about the Spring application context 
-  but 
-  still check the behavior of the application unit in isolation,
+* [Spring-specific unit tests](#spring-specific-unit-tests) that use information about the Spring application context,
 * and [integration tests](#integration-tests) that validate interactions between Spring components.
 
 Hereinafter, by _components_ we mean Spring components.
