@@ -29,8 +29,8 @@ Testing frameworks supported:
 
 | Testing framework | Generating standard and Spring-specific unit tests | Generating integration tests |
 |-------------------|----------------------------------------------------|------------------------------|
-| JUnit4            | :heavy_check_mark:                                 | :heavy_check_mark:           |
-| JUnit5            | :heavy_check_mark:                                 | :heavy_check_mark:           |
+| JUnit 4            | :heavy_check_mark:                                 | :heavy_check_mark:           |
+| JUnit 5            | :heavy_check_mark:                                 | :heavy_check_mark:           |
 | TestNG            | :heavy_check_mark:                                 | :x:                          |
 
 ## Standard unit tests
